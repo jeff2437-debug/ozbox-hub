@@ -37,6 +37,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['29 Nov 2026', 'https://mortgage.ozbox.org/rate-rise-cost-by-loan-size/', 'What a rate rise costs by loan size'],
   ['29 Nov 2026', 'https://fakeaway.ozbox.org/recipes/air-fryer-chicken-schnitzel/', 'Air fryer chicken schnitzel'],
   ['27 Nov 2026', 'https://lotto.ozbox.org/guides/biggest-powerball-jackpots/', "Australia's biggest Powerball jackpots"],
   ['24 Nov 2026', 'https://mortgage.ozbox.org/lvr-and-lenders-mortgage-insurance/', 'LVR and lenders mortgage insurance explained'],
