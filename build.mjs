@@ -12,10 +12,10 @@ const SITES = [
     ['syndicate-calculator/', 'Syndicate calculator', 'What a syndicate costs each person, its odds for every division, and how prizes split.'],
   ]],
   ['https://ev.ozbox.org/', 'ev', 'Electric car costs', 'What an electric car really costs to run in Australia, using official efficiency figures, real-world tests and current electricity prices.', [
+    ['total-cost/', 'EV vs petrol total cost (TCO)', 'Price, depreciation, insurance, servicing, tyres and energy over 3 to 8 years.'],
     ['running-costs/', 'EV vs petrol running costs', 'Compare a year of charging with a year of filling up, for any model.'],
     ['charging-cost-by-state/', 'Charging cost by state', 'Home charging costs in every state at 2026-27 prices, plus public fast charging.'],
-    ['ev-fbt-changes-2027/', 'FBT changes from April 2027', 'What the new $75,000 cap and 25% discount mean for novated leases.'],
-    ['compare/', 'Head-to-head comparisons', 'Model Y vs Sealion 7, iX3 vs Model Y and more: costs, range and every variant.'],
+    ['ev-myths/', 'EV myths and concerns', 'Battery life, fires, range, towing and the grid, checked against real data.'],
   ]],
   ['https://mortgage.ozbox.org/', 'mortgage', 'Mortgage maths', 'A home loan calculator that shows how long your loan will really take, and guides to extra repayments, offset, redraw, refinancing and more.', [
     ['', 'Mortgage payoff calculator', 'Repayment frequency, extra repayments, offset and redraw, with a balance graph.'],
@@ -37,6 +37,8 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['5 Dec 2026', 'https://ev.ozbox.org/ev-myths/', 'EV myths and concerns: what the evidence says'],
+  ['5 Dec 2026', 'https://ev.ozbox.org/total-cost/', 'EV vs petrol total cost of ownership calculator'],
   ['29 Nov 2026', 'https://mortgage.ozbox.org/rate-rise-cost-by-loan-size/', 'What a rate rise costs by loan size'],
   ['29 Nov 2026', 'https://fakeaway.ozbox.org/recipes/air-fryer-chicken-schnitzel/', 'Air fryer chicken schnitzel'],
   ['27 Nov 2026', 'https://lotto.ozbox.org/guides/biggest-powerball-jackpots/', "Australia's biggest Powerball jackpots"],
@@ -95,8 +97,9 @@ ${body}
 </html>`;
 
 const home = `<header class="hero"><img src="/logo.svg" alt="ozbox logo" width="120" height="120"><div><h1>ozbox</h1>
-<p class="lede">A small family of free, independent Australian websites. Each one takes an everyday question that comes down to numbers, works it out properly
-and explains the answer in plain English. No sign-ups, no paywalls, and nobody pays to be featured.</p></div></header>
+<p class="lede"><strong>Free Australian calculators and clear answers, with the numbers shown.</strong> Lotto odds, electric car costs, mortgage payoff,
+probability paradoxes and takeaway recipes made at home: each site takes an everyday question that comes down to numbers, works it out properly
+and explains how. No sign-ups, no paywalls, and nobody pays to be featured.</p></div></header>
 <h2>The sites</h2>
 ${SITES.map(([url, k, name, desc, guides]) => `<section class="site"><div class="head"><img src="/icons/${k}.svg" alt="" width="56" height="56"><div>
 <h3><a href="${url}">${name}</a></h3><p>${desc}</p></div></div>
@@ -113,7 +116,7 @@ figures come from, so you can check them yourself.</p>
 at 6.75% in late November 2026 to match today's typical loan size and rate, for example.</p>
 </div>
 <h2>Recently added</h2>
-<div class="prose"><ul class="new">${NEW.map(([d, u, t]) => `<li><time>${d}</time> <a href="${u}">${t}</a></li>`).join('')}</ul></div>`;
+<div class="prose"><ul class="new">${NEW.slice(0, 8).map(([d, u, t]) => `<li><time>${d}</time> <a href="${u}">${t}</a></li>`).join('')}</ul></div>`;
 
 const about = `<h1>About ozbox</h1>
 <div class="prose">
