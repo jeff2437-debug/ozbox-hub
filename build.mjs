@@ -3,6 +3,13 @@ import { mkdirSync, writeFileSync, copyFileSync, rmSync } from 'node:fs';
 const OUT = 'site';
 const UPDATED = 'November 2026';
 
+// ---------- Christmas sale banner for the OzboxPrints Etsy shop
+// Removes itself after the sale: builds after SALE_END leave it out, and pages built
+// before then hide it in the browser once 31 Dec has passed (Brisbane time).
+const SALE_END = Date.parse('2027-01-01T00:00:00+10:00');   // end of 31 Dec 2026, AEST
+const SALE_BANNER = Date.now() < SALE_END ? `<div class="shop-sale" id="shop-sale"><div class="wrap">🎄 <strong>Christmas sale on our art prints:</strong> buy 2 and save 20% (orders AU$15+), or save 30% on orders AU$40+. Ends 31 December. <a href="https://ozboxprints.etsy.com/" rel="noopener">Shop OzboxPrints on Etsy</a></div></div>
+<script>if(Date.now()>=${SALE_END})document.getElementById('shop-sale').remove()</script>` : '';
+
 // [url, icon, name, description, featured guides [path, title, summary]]
 const SITES = [
   ['https://lotto.ozbox.org/', 'lotto', 'Lotto odds', 'Exact odds for Powerball, Oz Lotto, Saturday Lotto and Set for Life, worked out from the game rules, plus system entries, syndicates and expected value.', [
@@ -68,7 +75,8 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem}
 .site li a{font-weight:600}.site li span{display:block;color:#5a6a80;font-size:.9rem;line-height:1.45}
 .prose{background:#fff;border:1px solid #dbe3ee;border-radius:14px;padding:1.2rem 1.4rem}.prose h2:first-child{margin-top:0}
 .new{list-style:none;padding:0;margin:0}.new li{padding:.35rem 0;border-bottom:1px solid #edf1f6}.new time{color:#5a6a80;font-size:.88rem;display:inline-block;min-width:7rem}
-footer{max-width:960px;margin:0 auto;padding:1rem 1rem 2rem;color:#5a6a80;font-size:.9rem}footer nav{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:.4rem}`;
+footer{max-width:960px;margin:0 auto;padding:1rem 1rem 2rem;color:#5a6a80;font-size:.9rem}footer nav{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:.4rem}
+.shop-sale{background:#fff4d6;border-bottom:1px solid #ecd9a4;color:#3d2e05;font-size:.92rem;line-height:1.45}.shop-sale .wrap{max-width:960px;margin:0 auto;padding:.55rem 1rem}.shop-sale a{color:#9a1c1c;font-weight:700;white-space:nowrap}`;
 
 const page = (path, title, desc, body, extraLd = []) => `<!doctype html>
 <html lang="en-AU">
@@ -88,6 +96,7 @@ ${[{ '@context': 'https://schema.org', '@type': 'Organization', name: 'ozbox', u
 </head>
 <body>
 <div class="top"><nav><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34">ozbox</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div>
+${SALE_BANNER}
 <main>
 ${body}
 </main>
