@@ -44,6 +44,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['9 Dec 2026', 'https://paradox.ozbox.org/gamblers-fallacy/', "The gambler's fallacy: is tails ever due?"],
   ['5 Dec 2026', 'https://ev.ozbox.org/ev-myths/', 'EV myths and concerns: what the evidence says'],
   ['5 Dec 2026', 'https://ev.ozbox.org/total-cost/', 'EV vs petrol total cost of ownership calculator'],
   ['29 Nov 2026', 'https://mortgage.ozbox.org/rate-rise-cost-by-loan-size/', 'What a rate rise costs by loan size'],
