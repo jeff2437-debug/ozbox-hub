@@ -1,7 +1,8 @@
 // ozbox.org hub — `node build.mjs` writes ./site
 import { mkdirSync, writeFileSync, copyFileSync, rmSync } from 'node:fs';
+import { ARTICLES } from './articles.mjs';
 const OUT = 'site';
-const UPDATED = 'November 2026';
+const UPDATED = 'December 2026';
 
 // ---------- Christmas sale banner for the OzboxPrints Etsy shop
 // Removes itself after the sale: builds after SALE_END leave it out, and pages built
@@ -44,6 +45,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['9 Dec 2026', 'https://ozbox.org/articles/everyday-odds-explained/', 'How likely is it really? Everyday odds explained'],
   ['9 Dec 2026', 'https://paradox.ozbox.org/gamblers-fallacy/', "The gambler's fallacy: is tails ever due?"],
   ['5 Dec 2026', 'https://ev.ozbox.org/ev-myths/', 'EV myths and concerns: what the evidence says'],
   ['5 Dec 2026', 'https://ev.ozbox.org/total-cost/', 'EV vs petrol total cost of ownership calculator'],
@@ -62,7 +64,8 @@ for (const d of ['icons', 'about', 'contact', 'privacy']) mkdirSync(`${OUT}/${d}
 for (const [, k] of SITES) copyFileSync(`src/${k}.svg`, `${OUT}/icons/${k}.svg`);
 copyFileSync('src/logo.svg', `${OUT}/logo.svg`); copyFileSync('src/favicon.svg', `${OUT}/favicon.svg`);
 
-const css = `*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#0d2340;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+const css = `.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:.8rem 0;font-size:.95rem}th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid #d8e0ea}th{background:#e8eef6}.small{font-size:.88rem;color:#4a5b70}.tools{background:#fff;border:1px solid #d8e0ea;border-radius:12px;padding:.8rem 1.1rem;margin:1.6rem 0}.tools h2{margin:.2rem 0 .4rem;font-size:1.1rem}.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}.cat{background:#fff;border:1px solid #d8e0ea;border-radius:12px;padding:.8rem 1.1rem}.cat h3{margin:.2rem 0 .5rem}.cat ul{margin:0;padding-left:1.1rem}.crumbs{font-size:.9rem;color:#4a5b70}.meta{color:#4a5b70;font-size:.9rem}
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#0d2340;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:#0b5fa5}main{max-width:960px;margin:0 auto;padding:1.5rem 1rem 2rem}
 .top{background:#fff;border-bottom:1px solid #dbe3ee}.top nav{max-width:960px;margin:0 auto;padding:.6rem 1rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
 .top a{text-decoration:none;font-weight:600}.top .brand{display:flex;align-items:center;gap:.5rem;color:#0d2340;margin-right:auto}.top .brand img{width:34px;height:34px}
@@ -96,16 +99,18 @@ const page = (path, title, desc, body, extraLd = []) => `<!doctype html>
 ${[{ '@context': 'https://schema.org', '@type': 'Organization', name: 'ozbox', url: 'https://ozbox.org/', logo: 'https://ozbox.org/logo.svg', email: 'contact@ozbox.org' }, ...extraLd].map(d => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('\n')}
 </head>
 <body>
-<div class="top"><nav><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34">ozbox</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div>
+<div class="top"><nav><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34">ozbox</a><a href="/articles/">Explainers</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div>
 ${SALE_BANNER}
 <main>
 ${body}
 </main>
-<footer><nav><a href="/">Home</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+<footer><nav><a href="/">Home</a><a href="/articles/">Explainers</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
 <p>ozbox is independent and isn't affiliated with any lottery operator, lender, car maker or restaurant. Guides are general information, not financial advice.</p></footer>
 </body>
 </html>`;
 
+const CATS = ['Odds & Probability', 'Money', 'Cars & Energy', 'Food'];
+const catBlocks = () => CATS.filter(c => ARTICLES.some(a => a.cat === c)).map(c => `<section class="cat"><h3>${c}</h3><ul>${ARTICLES.filter(a => a.cat === c).map(a => `<li><a href="/articles/${a.slug}/">${a.title}</a></li>`).join('')}</ul></section>`).join('');
 const home = `<header class="hero"><img src="/logo.svg" alt="ozbox logo" width="120" height="120"><div><h1>ozbox</h1>
 <p class="lede"><strong>Free Australian calculators and clear answers, with the numbers shown.</strong> Lotto odds, electric car costs, mortgage payoff,
 probability paradoxes and takeaway recipes made at home: each site takes an everyday question that comes down to numbers, works it out properly
@@ -114,6 +119,9 @@ and explains how. No sign-ups, no paywalls, and nobody pays to be featured.</p><
 ${SITES.map(([url, k, name, desc, guides]) => `<section class="site"><div class="head"><img src="/icons/${k}.svg" alt="" width="56" height="56"><div>
 <h3><a href="${url}">${name}</a></h3><p>${desc}</p></div></div>
 <ul>${guides.map(([p, t, s]) => `<li><a href="${url}${p}">${t}</a><span>${s}</span></li>`).join('')}</ul></section>`).join('\n')}
+<h2>Explainers</h2>
+<p>Plain-English guides to the numbers behind everyday decisions. <a href="/articles/">All explainers</a></p>
+<div class="cats">${catBlocks()}</div>
 <h2>How the numbers are worked out</h2>
 <div class="prose">
 <p><strong>From first principles.</strong> Lotto odds are counted exactly from each game's rules, then checked against the odds the lottery operators
@@ -130,7 +138,7 @@ at 6.75% in late November 2026 to match today's typical loan size and rate, for 
 
 const about = `<h1>About ozbox</h1>
 <div class="prose">
-<p class="lede">ozbox is a small group of free websites that answer everyday Australian questions with real numbers: what are my lotto odds, what does
+<p class="lede">ozbox is a small group of free websites, plus a growing set of <a href="/articles/">plain-English explainers</a>, that answer everyday Australian questions with real numbers: what are my lotto odds, what does
 an electric car cost to run, how long will my mortgage take, why does switching doors win, and can I make that takeaway favourite at home?</p>
 <h2>Why it exists</h2>
 <p>Most of these questions have a definite answer, but it's often buried in jargon, rounded to uselessness or skewed by someone selling something.
@@ -195,9 +203,29 @@ writeFileSync(`${OUT}/about/index.html`, page('/about/', 'About ozbox', 'What oz
 writeFileSync(`${OUT}/contact/index.html`, page('/contact/', 'Contact ozbox', 'How to contact ozbox about corrections, rule changes and suggestions.', contact));
 writeFileSync(`${OUT}/privacy/index.html`, page('/privacy/', 'Privacy policy | ozbox', 'How ozbox and its sites handle data, analytics, advertising and cookies.', privacy));
 writeFileSync(`${OUT}/404.html`, page('/404', "Page not found | ozbox", 'That page isn\'t here.', `<h1>That page isn't here</h1><p>Try one of the sites below.</p>` + home.slice(home.indexOf('<h2>The sites</h2>'))).replace('<link rel="canonical" href="https://ozbox.org/404">', '<meta name="robots" content="noindex">'));
+
+const fmtDate = d => new Date(d + 'T00:00:00+10:00').toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+mkdirSync(`${OUT}/articles`, { recursive: true });
+writeFileSync(`${OUT}/articles/index.html`, page('/articles/', 'Explainers: the numbers behind everyday decisions | ozbox',
+  'Plain-English explainers from ozbox on odds and probability, money, cars and energy, and food, with worked examples and free tools.',
+  `<p class="crumbs"><a href="/">ozbox</a> › Explainers</p><h1>Explainers</h1><div class="prose"><p class="lede">Plain-English guides to the numbers behind everyday Australian decisions, with worked examples, tables and links to free tools for working out your own figures.</p></div><div class="cats">${catBlocks()}</div>`));
+for (const a of ARTICLES) {
+  mkdirSync(`${OUT}/articles/${a.slug}`, { recursive: true });
+  const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.desc, datePublished: a.date, dateModified: a.modified || a.date,
+    author: { '@type': 'Organization', name: 'ozbox', url: 'https://ozbox.org/about/' }, publisher: { '@type': 'Organization', name: 'ozbox', logo: { '@type': 'ImageObject', url: 'https://ozbox.org/logo.svg' } },
+    mainEntityOfPage: `https://ozbox.org/articles/${a.slug}/` };
+  const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['ozbox', 'https://ozbox.org/'], ['Explainers', 'https://ozbox.org/articles/'], [a.short, `https://ozbox.org/articles/${a.slug}/`]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) };
+  const more = ARTICLES.filter(b => b !== a).slice(0, 4);
+  writeFileSync(`${OUT}/articles/${a.slug}/index.html`, page(`/articles/${a.slug}/`, `${a.title} | ozbox`, a.desc,
+    `<p class="crumbs"><a href="/">ozbox</a> › <a href="/articles/">Explainers</a> › ${a.cat}</p><article class="prose"><h1>${a.title}</h1><p class="meta">${a.cat} · ${fmtDate(a.date)}</p>
+${a.body}
+<aside class="tools"><h2>Work out your own numbers</h2><ul>${a.tools.map(([u, t]) => `<li><a href="${u}">${t}</a></li>`).join('')}</ul></aside>
+${more.length ? `<h2>More explainers</h2><ul>${more.map(b => `<li><a href="/articles/${b.slug}/">${b.title}</a></li>`).join('')}</ul>` : ''}
+<p class="small">General information only, not financial advice. Spotted an error? <a href="/contact/">Let us know</a>.</p></article>`, [ld, crumbs]));
+}
 writeFileSync(`${OUT}/ads.txt`, 'google.com, pub-3136341800882537, DIRECT, f08c47fec0942fa0\n');
 writeFileSync(`${OUT}/robots.txt`, 'User-agent: *\nAllow: /\nSitemap: https://ozbox.org/sitemap.xml\n');
 writeFileSync(`${OUT}/sitemap.xml`, '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-  + ['/', '/about/', '/contact/', '/privacy/'].map(p => `<url><loc>https://ozbox.org${p}</loc></url>`).join('') + '</urlset>\n');
+  + ['/', '/articles/', ...ARTICLES.map(a => `/articles/${a.slug}/`), '/about/', '/contact/', '/privacy/'].map(p => `<url><loc>https://ozbox.org${p}</loc></url>`).join('') + '</urlset>\n');
 writeFileSync(`${OUT}/_redirects`, '');
 console.log('Built hub');
