@@ -62,7 +62,7 @@ const NEW = [
 rmSync(OUT, { recursive: true, force: true });
 for (const d of ['icons', 'about', 'contact', 'privacy']) mkdirSync(`${OUT}/${d}`, { recursive: true });
 for (const [, k] of SITES) copyFileSync(`src/${k}.svg`, `${OUT}/icons/${k}.svg`);
-copyFileSync('src/logo.svg', `${OUT}/logo.svg`); copyFileSync('src/favicon.svg', `${OUT}/favicon.svg`);
+copyFileSync('src/logo.svg', `${OUT}/logo.svg`); copyFileSync('src/logo-black.svg', `${OUT}/logo-black.svg`); copyFileSync('src/favicon.svg', `${OUT}/favicon.svg`);
 
 const css = `.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:.8rem 0;font-size:.95rem}th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid #d8e0ea}th{background:#e8eef6}.small{font-size:.88rem;color:#4a5b70}.tools{background:#fff;border:1px solid #d8e0ea;border-radius:12px;padding:.8rem 1.1rem;margin:1.6rem 0}.tools h2{margin:.2rem 0 .4rem;font-size:1.1rem}.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}.cat{background:#fff;border:1px solid #d8e0ea;border-radius:12px;padding:.8rem 1.1rem}.cat h3{margin:.2rem 0 .5rem}.cat ul{margin:0;padding-left:1.1rem}.crumbs{font-size:.9rem;color:#4a5b70}.meta{color:#4a5b70;font-size:.9rem}
 *{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#0d2340;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
