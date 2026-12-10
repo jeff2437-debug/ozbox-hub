@@ -2,6 +2,70 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'what-winning-lotto-numbers-look-like',
+  title: 'Is 1-2-3-4-5-6 a bad lotto ticket? What winning numbers really look like',
+  short: 'What winning numbers look like',
+  desc: "Every lotto ticket has the same odds, but draws aren't shapeless. Exact counts of consecutive pairs, repeats, odd/even splits and birthday numbers in Australian lotto.",
+  cat: 'Odds & Probability',
+  date: '2026-12-11',
+  tools: [
+    ['https://lotto.ozbox.org/saturday-lotto/', 'Saturday Lotto odds calculator'],
+    ['https://lotto.ozbox.org/guides/how-lottery-odds-work/', 'How lottery odds work'],
+    ['https://paradox.ozbox.org/gamblers-fallacy/', 'Gambler\'s fallacy simulator'],
+  ],
+  body: `<p class="lede">Nobody has ever seen 1, 2, 3, 4, 5, 6 come up in Saturday Lotto, yet it has exactly the same chance as the ticket you played last week: 1 in 8,145,060. The difference is not in the ticket but in how many other tickets look like it. This guide counts them.</p>
+
+<h2>Every ticket has the same odds</h2>
+<p>Saturday Lotto (Gold Lotto in Queensland) draws six winning numbers from a barrel of 45, plus two supplementary numbers. The number of different sets of six you can choose from 45 is:</p>
+<p class="formula">C(45, 6) = (45 × 44 × 43 × 42 × 41 × 40) ÷ (6 × 5 × 4 × 3 × 2 × 1) = 8,145,060</p>
+<p>The barrel doesn't know which balls have friendly-looking numbers on them, so each of those 8,145,060 sets is equally likely to be the winning six. 1, 2, 3, 4, 5, 6 is one set. So is 7, 13, 22, 31, 38, 44. Each has a 1 in 8,145,060 chance on any Saturday.</p>
+<p>So why does 1-2-3-4-5-6 feel so unlikely? Because we don't remember draws as exact sets. We remember them as shapes: "a bit spread out", "a couple close together", "mostly low". Some shapes cover millions of tickets and some cover a handful. The rest of this guide counts how many tickets fall into each shape, which is what really decides what a typical draw looks like.</p>
+
+<h2>Counting a pattern: how often do two numbers sit side by side?</h2>
+<p>Take one pattern and count it exactly: draws where at least two of the six winning numbers are consecutive, like 17 and 18.</p>
+<p>It's easier to count the opposite, draws with no two numbers next to each other, and subtract. Here is the trick. Take a ticket with no neighbours and write it in order, say 3, 9, 15, 24, 30, 41. Now subtract 0 from the smallest, 1 from the next, 2 from the next, and so on up to 5 from the largest. You get 3, 8, 13, 21, 26, 36: six different numbers from 1 to 40.</p>
+<p>That squeeze works in both directions. Every set of six from 1 to 40 stretches back out (add 0, 1, 2, 3, 4, 5) into exactly one Saturday Lotto ticket with no neighbours. So the number of tickets with no consecutive numbers is:</p>
+<p class="formula">C(40, 6) = 3,838,380</p>
+<p>That leaves 8,145,060 minus 3,838,380 = 4,306,680 tickets with at least one consecutive pair. That's 52.9% of all tickets, so a little more than half of all Saturday Lotto draws include two numbers side by side. Most people guess far lower, which is why so few hand-picked tickets include a pair.</p>
+<p>The same squeeze works for any game: for k numbers chosen from n, the no-neighbours count is C(n − k + 1, k).</p>
+
+<h2>What a typical Saturday Lotto draw looks like</h2>
+<p>Counting every pattern the same way gives a clear picture of a normal draw. Each figure below is an exact count of tickets out of 8,145,060, so it is also the chance that a given Saturday's six winning numbers have that shape.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Pattern in the six winning numbers</th><th>Tickets with it</th><th>Share of draws</th></tr></thead>
+<tbody>
+<tr><td>At least one of last week's winning numbers comes up again</td><td>4,882,437</td><td>59.9% (about 6 in 10)</td></tr>
+<tr><td>At least two consecutive numbers</td><td>4,306,680</td><td>52.9% (about half)</td></tr>
+<tr><td>Two, three or four odd numbers</td><td>6,623,540</td><td>81.3% (about 4 in 5)</td></tr>
+<tr><td>Numbers add up to between 108 and 168</td><td>5,562,590</td><td>68.3% (about 2 in 3)</td></tr>
+<tr><td>All six numbers are 31 or lower ("birthday numbers")</td><td>736,281</td><td>9.0% (about 1 in 11)</td></tr>
+<tr><td>All six numbers odd, or all six even</td><td>175,560</td><td>2.2% (about 1 in 46)</td></tr>
+<tr><td>Six numbers in a row, like 1 to 6 or 22 to 27</td><td>40</td><td>1 in about 204,000</td></tr>
+</tbody></table></div>
+<p>A few of these deserve a closer look.</p>
+<p><strong>Repeats are normal.</strong> C(39, 6) = 3,262,623 tickets avoid all six of last week's numbers, so 6 draws in 10 bring back at least one. A number that "just came up" is not less likely to come up again, and a number that hasn't appeared for months is not due. The barrel has no memory.</p>
+<p><strong>Birthday tickets miss most draws.</strong> In about 10 Saturdays out of 11, at least one winning number is 32 or higher. A ticket made only of birthdays can still win, at the usual 1 in 8,145,060, but it can never match a draw like that.</p>
+<p><strong>The sum clusters in the middle.</strong> Six numbers from 45 average 138 when added up. 105,690 tickets sum to exactly 138. Only one ticket sums to 21, the lowest total possible: 1, 2, 3, 4, 5, 6.</p>
+<p><strong>Six in a row is the rarest shape here.</strong> There are only 40 runs of six consecutive numbers (1 to 6, up to 40 to 45). With one Saturday draw a week, you'd expect to wait around 3,900 years to see any of them.</p>
+
+<h2>Oz Lotto and Powerball: bigger tickets, more clumping</h2>
+<p>The same counts for the seven-number games show that the more numbers you draw from a smaller barrel, the more often patterns turn up. Powerball's figures are for its seven main numbers (7 from 35); the Powerball itself comes from a separate barrel.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Pattern in the winning numbers</th><th>Saturday Lotto (6 from 45)</th><th>Oz Lotto (7 from 47)</th><th>Powerball (7 from 35)</th></tr></thead>
+<tbody>
+<tr><td>At least two consecutive numbers</td><td>53%</td><td>64%</td><td>77%</td></tr>
+<tr><td>At least one repeat from the previous draw</td><td>60%</td><td>70%</td><td>82%</td></tr>
+<tr><td>All numbers 31 or lower</td><td>9%</td><td>4%</td><td>39%</td></tr>
+</tbody></table></div>
+<p>In Powerball, three draws in four include a consecutive pair, and four in five bring back a number from the week before. A ticket that carefully avoids both is betting against the most common shapes.</p>
+
+<h2>So which numbers should you pick?</h2>
+<p>It makes no difference to your chance of winning. Every set of numbers has the same odds, whether it looks random or not, and the counts above describe draws, not your ticket.</p>
+<p>What your choice can change is how many people you'd share a prize with. Division 1 is split between every winning entry, so a set that lots of people play, such as 1 to 6 or a spread of birthdays, would pay less per winner if it came up. A Quick Pick avoids that without any effort. <a href="https://lotto.ozbox.org/guides/biggest-powerball-jackpots/">How often the Powerball jackpot is shared</a> looks at real draws.</p>
+<p>The <a href="https://lotto.ozbox.org/saturday-lotto/">odds calculator</a> works out every division for standard games, Pick entries and System entries, and <a href="https://lotto.ozbox.org/guides/how-lottery-odds-work/">How lottery odds work</a> walks through the counting behind them. Lotto is entertainment: play with money you're happy to spend.</p>
+<p class="small">If gambling is affecting you or someone you know, free and confidential help is available from <a href="https://www.gamblinghelponline.org.au/">Gambling Help Online</a> or on 1800 858 858.</p>`,
+},
+{
   slug: 'everyday-odds-explained',
   title: 'How likely is it really? Everyday odds explained',
   short: 'Everyday odds explained',
