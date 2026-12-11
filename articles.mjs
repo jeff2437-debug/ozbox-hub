@@ -2,6 +2,95 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'kw-vs-kwh-explained',
+  title: 'kW vs kWh: the difference behind your power bill and an electric car',
+  short: 'kW vs kWh explained',
+  desc: 'What the difference between a kilowatt and a kilowatt-hour really is, and how it explains your electricity bill, EV charging times, battery sizes and why electric cars use so much less energy than petrol cars. Worked Australian examples.',
+  cat: 'Cars & Energy',
+  date: '2026-12-11',
+  tools: [
+    ['https://ev.ozbox.org/charging/', 'EV home charging calculator'],
+    ['https://ev.ozbox.org/running-costs/', 'EV vs petrol running costs'],
+    ['https://ev.ozbox.org/charging-cost-by-state/', 'EV charging cost by state'],
+  ],
+  body: `<p class="lede">An electricity bill charges you in kilowatt-hours. A wall charger is sold in kilowatts. A car battery is measured in kilowatt-hours, and the car's motor in kilowatts. The two units sound almost the same, but they measure different things, and once the difference clicks, a lot of energy maths becomes simple. This explainer walks through it with real numbers.</p>
+
+<h2>Power and energy: speed and distance</h2>
+<p>A <strong>kilowatt (kW)</strong> is a rate: how fast energy is being used or delivered right now. A <strong>kilowatt-hour (kWh)</strong> is an amount: how much energy has been used or stored in total.</p>
+<p>The easiest comparison is a car trip. Speed (km/h) tells you how fast you are going; distance (km) tells you how far you went. Drive at 100 km/h for 2 hours and you cover 200 km. Energy works the same way:</p>
+<p class="formula">energy (kWh) = power (kW) × time (hours)</p>
+<p>So 1 kWh is what you use running something at 1 kW for 1 hour, or at 2 kW for half an hour, or at 100 W for 10 hours. (1 kW = 1,000 W.)</p>
+<p>There is no such unit as a "kW per hour" or "kW/h". If you see it, the writer almost always meant kWh.</p>
+
+<h2>Household examples</h2>
+<p>The power rating on an appliance (in watts or kilowatts) tells you how fast it draws energy while it runs. How long it runs decides how much energy it uses, and that is what you pay for. At 30c per kWh:</p>
+<table>
+<thead><tr><th>Appliance</th><th>Power</th><th>Time running</th><th>Energy used</th><th>Cost at 30c/kWh</th></tr></thead>
+<tbody>
+<tr><td>LED light</td><td>10 W</td><td>5 hours</td><td>0.05 kWh</td><td>1.5c</td></tr>
+<tr><td>Kettle</td><td>2,400 W</td><td>3 minutes</td><td>0.12 kWh</td><td>3.6c</td></tr>
+<tr><td>TV</td><td>100 W</td><td>4 hours</td><td>0.4 kWh</td><td>12c</td></tr>
+<tr><td>Clothes dryer</td><td>2,400 W</td><td>1.5 hours</td><td>3.6 kWh</td><td>$1.08</td></tr>
+<tr><td>Air conditioner</td><td>1,500 W (electricity drawn)</td><td>6 hours</td><td>9 kWh</td><td>$2.70</td></tr>
+<tr><td>Electric car on a normal power point</td><td>2,300 W</td><td>10 hours</td><td>23 kWh</td><td>$6.90</td></tr>
+</tbody>
+</table>
+<p>The kettle is one of the most powerful things in the house, yet it barely shows up on the bill, because it only runs for a few minutes. The air conditioner and an electric car draw less power, but for hours at a time, so they use far more energy.</p>
+
+<h2>Reading your electricity bill</h2>
+<p>Most Australian bills have two main parts:</p>
+<ul>
+<li>a <strong>usage charge</strong> in cents per kWh, which depends on how much energy you used, and</li>
+<li>a <strong>daily supply charge</strong> in cents or dollars per day, which you pay regardless of what you use.</li>
+</ul>
+<p>On a time-of-use plan the usage charge changes through the day, so the same kWh can cost several times more in the evening peak than overnight or in the middle of the day. That is why <em>when</em> you run big loads such as a dryer, pool pump or car charger matters as much as how much they use. Some retailers also charge "demand" tariffs based on your highest kW in a period, which is one of the few times your bill depends on power rather than energy.</p>
+
+<h2>Electric cars: the battery is the tank, the charger is the pump</h2>
+<p>An EV's <strong>battery size in kWh</strong> is like the size of a petrol tank: it says how much energy the car can hold. Its <strong>energy use in kWh per 100 km</strong> is like fuel economy. A car with a 60 kWh usable battery that uses 15.3 kWh/100 km (about a Tesla Model Y) can travel about <strong>390 km</strong> on a full battery, in ideal conditions.</p>
+<p>A <strong>charger's power in kW</strong> is like the speed of the petrol pump: it decides how long the fill takes. Adding 36 kWh (from 20% to 80% of that 60 kWh battery), assuming about 10% is lost as heat when charging from household power:</p>
+<table>
+<thead><tr><th>Charger</th><th>Range added per hour</th><th>Time to add 36 kWh</th></tr></thead>
+<tbody>
+<tr><td>Normal 10 A power point (2.3 kW)</td><td>about 14 km</td><td>about 17 hours</td></tr>
+<tr><td>Single-phase wall charger (7.2 kW)</td><td>about 42 km</td><td>about 5½ hours</td></tr>
+<tr><td>Three-phase wall charger (11 kW)</td><td>about 65 km</td><td>about 3½ hours</td></tr>
+<tr><td>Public DC fast charger (50 kW)</td><td>about 330 km</td><td>about 45 minutes</td></tr>
+</tbody>
+</table>
+<p>Two things limit the real speed. First, a car can only accept as much AC power as its built-in (onboard) charger allows. Many cars take only 7 kW from a wall box, so an 11 kW or 22 kW charger doesn't speed them up. Second, on DC fast chargers the car slows the charge as the battery fills, especially above about 80%. A "350 kW" fast charger only delivers that power to cars built to take it, and only for part of the session.</p>
+<p>The charger's power affects how <em>long</em> charging takes, not how much it costs. The cost depends on the energy:</p>
+<ul>
+<li>Putting 36 kWh into the battery from household power draws about 40 kWh from the grid. At 30c/kWh that is about <strong>$12</strong>.</li>
+<li>Driving 100 km uses 15.3 kWh in the car, or about 17 kWh from the grid, so about <strong>$5.10 per 100 km</strong> at 30c/kWh.</li>
+</ul>
+<p>Charging faster from a wall charger costs the same per kWh as charging slowly from a power point. The only thing that changes the price is the rate you pay per kWh: cheap off-peak or solar hours, a standard rate, or public fast charging, which usually costs two to three times more than home.</p>
+
+<h2>Petrol in kilowatt-hours</h2>
+<p>Petrol stores energy too. The Australian Government's National Greenhouse Accounts factors put petrol at 34.2 megajoules per litre, which is <strong>9.5 kWh per litre</strong>. That lets you compare a petrol car and an EV on the same scale:</p>
+<table>
+<thead><tr><th></th><th>Energy per 100 km</th></tr></thead>
+<tbody>
+<tr><td>Petrol car using 7.5 L/100 km</td><td>71 kWh</td></tr>
+<tr><td>EV using 15.3 kWh/100 km (17 kWh from the grid)</td><td>15 to 17 kWh</td></tr>
+</tbody>
+</table>
+<p>The petrol car uses roughly <strong>four times as much energy</strong> to cover the same distance. Most of the energy in petrol becomes heat in the engine and exhaust rather than movement, while an electric motor turns most of its energy into motion.</p>
+<p>Here is the surprise: per kWh of energy, petrol isn't especially expensive. At $2.00 to $2.40 a litre, petrol costs about <strong>21c to 25c per kWh</strong>, which is similar to grid electricity. The EV's running cost advantage comes almost entirely from using a quarter of the energy, not from cheaper energy, and it grows when the car is charged at cheap rates.</p>
+
+<h2>Other places the two units turn up</h2>
+<ul>
+<li><strong>Car motors</strong> are rated in kW too, as power. A 150 kW motor is about 200 horsepower. That says how quickly the car can accelerate, not how far it can go.</li>
+<li><strong>Rooftop solar</strong> systems are sold by their peak power in kW, such as 6.6 kW. How many kWh they actually make each day depends on the sun, the season and which way the panels face.</li>
+<li><strong>Home batteries</strong> have two numbers: how much they store (kWh) and how much they can deliver at once (kW). A battery can hold plenty of energy but still not be able to run an oven, a kettle and the air conditioner at the same time if its kW limit is too low.</li>
+<li><strong>Portable power stations</strong> are often rated in watt-hours (Wh), where 1,000 Wh = 1 kWh. A 1,000 Wh unit running a 60 W camping fridge lasts about 14 hours, allowing for around 15% lost in its inverter.</li>
+</ul>
+
+<h2>Try it with your own numbers</h2>
+<p>The <a href="https://ev.ozbox.org/charging/">EV home charging calculator</a> works out charging time and cost for your battery, charger and electricity rate. The <a href="https://ev.ozbox.org/running-costs/">running cost calculator</a> compares a year of EV charging with petrol, and <a href="https://ev.ozbox.org/charging-cost-by-state/">EV charging cost by state</a> shows what a kWh costs around Australia.</p>
+
+<p class="note">The figures in this article are illustrative. They use round prices (30c per kWh, $2.00 to $2.40 a litre), a car using 15.3 kWh/100 km, and about 10% charging losses on household power. Your appliances, tariff and car will give different numbers. Electrical work such as installing a wall charger must be done by a licensed electrician.</p>`,
+},
+{
   slug: 'paying-off-a-loan-faster',
   title: 'The maths of paying off a loan faster',
   short: 'Paying off a loan faster',

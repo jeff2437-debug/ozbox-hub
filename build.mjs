@@ -45,6 +45,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['11 Dec 2026', 'https://ozbox.org/articles/kw-vs-kwh-explained/', 'kW vs kWh explained'],
   ['11 Dec 2026', 'https://ozbox.org/articles/paying-off-a-loan-faster/', 'The maths of paying off a loan faster'],
   ['11 Dec 2026', 'https://ozbox.org/articles/what-winning-lotto-numbers-look-like/', 'What winning lotto numbers really look like'],
   ['9 Dec 2026', 'https://ozbox.org/articles/everyday-odds-explained/', 'How likely is it really? Everyday odds explained'],
