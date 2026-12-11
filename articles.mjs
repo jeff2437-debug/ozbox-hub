@@ -2,6 +2,105 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'paying-off-a-loan-faster',
+  title: 'The maths of paying off a loan faster',
+  short: 'Paying off a loan faster',
+  desc: 'Why early extra repayments save so much interest, how offset and redraw compare, and whether fortnightly repayments really help. Worked Australian examples.',
+  cat: 'Money',
+  date: '2026-12-11',
+  tools: [
+    ['https://mortgage.ozbox.org/', 'Mortgage payoff calculator'],
+    ['https://mortgage.ozbox.org/extra-repayments/', 'Extra repayments calculator'],
+    ['https://mortgage.ozbox.org/offset-vs-redraw/', 'Offset vs redraw'],
+    ['https://mortgage.ozbox.org/fortnightly-vs-monthly-repayments/', 'Fortnightly vs monthly repayments'],
+  ],
+  body: `<p class="lede">An extra $200 a month on a typical Australian home loan can cut more than four years off it and save over $100,000 in interest. That sounds too good to be true, but it falls straight out of how loan interest works. This explainer walks through the maths with real numbers.</p>
+
+<h2>The example loan</h2>
+<p>All the examples below use the same loan, so they can be compared directly:</p>
+<ul>
+<li>$600,000 borrowed</li>
+<li>6.0% a year, variable, with interest charged monthly</li>
+<li>30-year principal and interest loan</li>
+</ul>
+<p>The minimum repayment is about <strong>$3,597 a month</strong>. Over 30 years you would pay back about $1.295 million: the $600,000 you borrowed plus roughly <strong>$695,000 in interest</strong>. Real lenders calculate interest daily and the numbers move a little with rate changes, but the patterns below hold for any loan.</p>
+
+<h2>Why the early years are mostly interest</h2>
+<p>Each month the lender charges interest on whatever you still owe. In the first month that is 6% ÷ 12 = 0.5% of $600,000, or $3,000. Your $3,597 repayment covers the $3,000 of interest first, and only the remaining $597 reduces the balance.</p>
+<p>As the balance shrinks, the interest each month shrinks too, so more of the same repayment goes to the principal. By the last few years almost the whole repayment is principal. This is why a loan balance drops painfully slowly at first and then quickly at the end.</p>
+<p>It is also the key to paying a loan off faster. Any extra dollar you pay goes <em>entirely</em> to principal, and that dollar then stops attracting 0.5% interest every month for the rest of the loan. The earlier it goes in, the more months of interest it avoids.</p>
+
+<h2>Extra monthly repayments</h2>
+<p>Here is what happens when you add a fixed extra amount to every monthly repayment from the start:</p>
+<table>
+<thead><tr><th>Extra per month</th><th>Loan paid off in</th><th>Total interest</th><th>Interest saved</th></tr></thead>
+<tbody>
+<tr><td>$0</td><td>30 years</td><td>$695,000</td><td>–</td></tr>
+<tr><td>$100</td><td>27 years 11 months</td><td>$636,600</td><td>$58,400</td></tr>
+<tr><td>$200</td><td>26 years 1 month</td><td>$588,300</td><td>$106,700</td></tr>
+<tr><td>$500</td><td>22 years 1 month</td><td>$482,300</td><td>$212,700</td></tr>
+<tr><td>$1,000</td><td>17 years 8 months</td><td>$374,400</td><td>$320,600</td></tr>
+</tbody>
+</table>
+<p>Paying an extra $200 a month adds up to about $75,000 over 26 years, yet it saves about $107,000 in interest. The saving is bigger than the extra money paid because each extra dollar avoids years of compounding interest.</p>
+<p>Notice the returns shrink a little as the extra grows ($100 saves $58,000, but $1,000 saves $321,000, not $584,000). That is simply because a bigger extra finishes the loan sooner, leaving fewer years of interest to save.</p>
+
+<h2>When a lump sum goes in matters</h2>
+<p>Suppose you get a $10,000 windfall: a tax refund, a bonus or an inheritance. Putting it on the loan always helps, but how much depends on when:</p>
+<table>
+<thead><tr><th>$10,000 paid in</th><th>Time saved</th><th>Interest saved</th></tr></thead>
+<tbody>
+<tr><td>Year 1</td><td>15 months</td><td>$45,000</td></tr>
+<tr><td>Year 5</td><td>12 months</td><td>$33,600</td></tr>
+<tr><td>Year 10</td><td>9 months</td><td>$22,600</td></tr>
+<tr><td>Year 20</td><td>5 months</td><td>$8,100</td></tr>
+</tbody>
+</table>
+<p>The same $10,000 is worth more than five times as much in interest saved if it goes in during the first year rather than the twentieth. In year one, that $10,000 would otherwise have been charged interest for 29 more years.</p>
+<p>A useful way to think about it: money on your home loan "earns" the loan's interest rate, tax-free and risk-free, because every dollar there avoids being charged that rate. At 6%, that is hard to beat with a savings account, where the interest you earn is also taxed. It is not the whole picture, though. Money in the loan is less flexible than cash, and investments such as super may grow faster over the long run. Which is better for you depends on your situation.</p>
+
+<h2>Offset vs redraw</h2>
+<p>Many Australian loans let you park spare money against the loan without losing access to it. There are two common ways.</p>
+<p><strong>An offset account</strong> is a transaction or savings account linked to the loan. Interest is charged on the loan balance <em>minus</em> the offset balance. If you owe $600,000 and keep $50,000 in offset, you are charged interest on $550,000, while your minimum repayment stays the same. The difference goes to principal, so the loan shrinks faster.</p>
+<p>In our example, keeping a steady $50,000 in offset from the start would cut the loan to about <strong>25 years 4 months</strong> and save around <strong>$202,000</strong> in interest. That assumes the $50,000 stays there the whole time; in real life offset balances go up and down.</p>
+<p><strong>Redraw</strong> means paying extra money straight into the loan, with the option of taking it back out later. While it sits there, the interest saving is the same as an offset. The differences are practical:</p>
+<ul>
+<li>Offset money stays in a normal account, usually with a card, so it is easy to spend from day to day. Redraw often needs a request through the lender's app, and some lenders set minimum amounts or fees.</li>
+<li>Lenders can change or limit redraw terms. Offset money is your deposit, not part of the loan.</li>
+<li>If you later move out and rent the property, money in offset can be moved without changing the loan. Pulling money out of redraw counts as new borrowing for tax purposes, which can reduce the interest you can claim. This is worth checking with an accountant before you rely on it.</li>
+<li>Loans with a full offset often have a slightly higher rate or an annual package fee. On a small balance, the fee can outweigh the benefit.</li>
+</ul>
+<p>For interest saved, offset and redraw are equal. The choice is about flexibility, fees and future plans.</p>
+
+<h2>Fortnightly vs half-monthly repayments</h2>
+<p>A common tip is "pay fortnightly and you'll pay off your loan years earlier." It's partly true, and the reason is often misunderstood.</p>
+<p>There are 26 fortnights in a year but only 24 half-months. If you pay <strong>half the monthly repayment every fortnight</strong>, you make 26 half-payments a year, which equals 13 monthly repayments instead of 12. That extra month each year is what does the work.</p>
+<table>
+<thead><tr><th>How you pay</th><th>Per payment</th><th>Paid off in</th><th>Interest saved</th></tr></thead>
+<tbody>
+<tr><td>Monthly</td><td>$3,597</td><td>30 years</td><td>–</td></tr>
+<tr><td>Half-monthly (24 a year)</td><td>$1,799</td><td>30 years</td><td>about $1,600</td></tr>
+<tr><td>Fortnightly, "true" equivalent (12 months' worth spread over 26)</td><td>$1,660</td><td>30 years</td><td>about $1,700</td></tr>
+<tr><td>Fortnightly, half the monthly amount</td><td>$1,799</td><td>24 years 6 months</td><td>about $149,000</td></tr>
+</tbody>
+</table>
+<p>Paying more often saves only a small amount on its own, because the balance comes down a little sooner each month. Almost all the benefit of the fortnightly trick comes from the extra month's repayment each year, about $3,600, and you'd get much the same result by adding $300 a month to monthly repayments.</p>
+<p>Check how your lender sets fortnightly repayments. Some use half the monthly amount, which gives the big saving. Others use the "true" fortnightly equivalent, which saves almost nothing.</p>
+
+<h2>What can get in the way</h2>
+<ul>
+<li><strong>Fixed-rate loans</strong> often cap extra repayments (for example $10,000 a year) and may charge break costs if you pay more. Variable loans usually allow unlimited extra repayments.</li>
+<li><strong>Rate changes</strong> shift all these numbers. When rates rise, the same extra repayment saves even more interest. When they fall, many lenders lower your minimum repayment. If you keep paying the old, higher amount, you get a free extra repayment every month.</li>
+<li><strong>Higher-interest debts first.</strong> A credit card at 20% or a car loan at 9% costs more than a 6% home loan, so extra money usually does more good there.</li>
+<li><strong>An emergency buffer</strong> matters. An offset or redraw balance can serve as one, as long as you can actually reach it.</li>
+</ul>
+
+<h2>Try it on your own loan</h2>
+<p>The examples above use one loan. The <a href="https://mortgage.ozbox.org/">mortgage payoff calculator</a> shows the balance graph for your own amount, rate and extra repayments, and the <a href="https://mortgage.ozbox.org/extra-repayments/">extra repayments page</a> compares several amounts side by side.</p>
+
+<p class="note">This article is general information, not financial advice. The figures are illustrative, calculated with monthly interest at a constant 6% rate. Your lender's fees, rate changes and daily interest will give slightly different results. Consider your own situation, or speak with a licensed adviser, before making decisions.</p>`,
+},
+{
   slug: 'what-winning-lotto-numbers-look-like',
   title: 'Is 1-2-3-4-5-6 a bad lotto ticket? What winning numbers really look like',
   short: 'What winning numbers look like',
