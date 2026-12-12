@@ -45,6 +45,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['12 Dec 2026', 'https://paradox.ozbox.org/fermi-paradox/', 'The Fermi paradox: Drake equation calculator'],
   ['11 Dec 2026', 'https://ozbox.org/articles/kw-vs-kwh-explained/', 'kW vs kWh explained'],
   ['11 Dec 2026', 'https://ozbox.org/articles/paying-off-a-loan-faster/', 'The maths of paying off a loan faster'],
   ['11 Dec 2026', 'https://ozbox.org/articles/what-winning-lotto-numbers-look-like/', 'What winning lotto numbers really look like'],
