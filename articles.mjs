@@ -2,6 +2,62 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'probability-puzzles-that-fool-everyone',
+  title: 'Four probability puzzles that fool almost everyone',
+  short: 'Four probability puzzles',
+  desc: 'Two children, shared birthdays, a box of gold coins and two coin-flip patterns: four short probability puzzles where intuition says one thing and the maths says another, each with a worked answer.',
+  cat: 'Odds & Probability',
+  date: '2026-12-14',
+  tools: [
+    ['https://paradox.ozbox.org/boy-or-girl-paradox/', 'Boy or girl paradox simulator'],
+    ['https://paradox.ozbox.org/birthday-paradox/', 'Birthday paradox simulator'],
+    ['https://paradox.ozbox.org/bertrands-box-paradox/', "Bertrand's box simulator"],
+    ['https://paradox.ozbox.org/penneys-game/', "Penney's game"],
+  ],
+  body: `<p class="lede">Probability is full of questions where your gut gives a confident answer and the maths says otherwise. Here are four of the best. Try each one before you read the answer.</p>
+
+<h2>1. The two children</h2>
+<p>A family has two children.</p>
+<ul>
+<li><strong>(a)</strong> You learn that at least one is a boy. What's the chance both are boys?</li>
+<li><strong>(b)</strong> You learn that the <em>oldest</em> is a boy. What's the chance both are boys?</li>
+<li><strong>(c)</strong> You learn that at least one is a boy <em>born on a Tuesday</em>. Now what's the chance?</li>
+</ul>
+<p><strong>Answers: (a) 1/3, (b) 1/2, (c) 13/27.</strong></p>
+<p>In (a) there are four equally likely families: boy-boy, boy-girl, girl-boy and girl-girl. Knowing there's a boy rules out girl-girl, so one of the remaining three is boy-boy. In (b) the older child is a boy, which leaves boy-boy or boy-girl, so it's 1/2.</p>
+<p>For (c), picture each child as a sex plus a day of the week. That's 14 possibilities per child and 196 for the pair. Pairs with at least one Tuesday boy number 14 + 14 − 1 = 27. Of those, 7 + 7 − 1 = 13 are boy-boy. Mentioning the weekday gives you extra information, which is why the answer moves from 1/3 to nearly 1/2.</p>
+<p class="formula">P(both boys | a Tuesday boy) = 13 ÷ 27 ≈ 0.48</p>
+
+<h2>2. The birthday problem</h2>
+<p>How many people do you need in a room before there's a better-than-even chance that two of them share a birthday?</p>
+<p><strong>Answer: just 23.</strong></p>
+<p>It's easier to work out the chance that <em>nobody</em> shares one: 365/365 × 364/365 × 363/365 and so on, down to 343/365 for the 23rd person. That comes to about 49.3%, so a shared birthday is about 50.7% likely. The surprise is that 23 people make 253 different pairs, and any one of them could match.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>People in the room</th><th>Chance two share a birthday</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>12%</td></tr>
+<tr><td>23</td><td>51%</td></tr>
+<tr><td>30</td><td>71%</td></tr>
+<tr><td>40</td><td>89%</td></tr>
+<tr><td>57</td><td>99%</td></tr>
+</tbody>
+</table></div>
+
+<h2>3. The three boxes</h2>
+<p>One box holds two gold coins, one holds two silver coins, and one holds one of each. You pick a box at random, pull out a coin without looking, and it's gold. What's the chance the other coin in that box is also gold?</p>
+<p><strong>Answer: 2/3, not 1/2.</strong></p>
+<p>There are three gold coins in total, and you were equally likely to have drawn any of them. Two of those coins are in the gold-gold box and only one is in the mixed box. So in two cases out of three, the other coin is gold too. The tempting answer of 1/2 counts boxes, when it should count coins.</p>
+
+<h2>4. Two coin-flip patterns</h2>
+<p>Flip a fair coin until you see heads followed by heads (HH). On average, how many flips does that take? How about heads followed by tails (HT)?</p>
+<p><strong>Answer: HH takes 6 flips on average, but HT takes only 4.</strong></p>
+<p>HT never wastes progress. Once you've flipped a head, a tail finishes the job, and another head just keeps you waiting with a head already in hand. With HH, a tail after your first head sends you right back to the start. Working it through, the average comes to 4 for HT and 6 for HH, even though both patterns are equally likely on any given pair of flips.</p>
+
+<h2>The common thread</h2>
+<p>In each puzzle, extra information or hidden structure changes the odds in a way our intuition misses: which child you were told about, how many pairs a room really holds, whether you're counting boxes or coins, and how much progress a miss throws away. The same habit helps with real-world odds, such as lottery draws, where it's easy to feel that a pattern is "due". Each draw is independent, and no number is ever owed.</p>
+<p class="note">Each puzzle has an interactive version on Paradox Lab where you can run thousands of trials and watch the answer appear. If gambling is causing you problems, free and confidential help is available from Gambling Help Online on 1800 858 858.</p>`,
+},
+{
   slug: 'kw-vs-kwh-explained',
   title: 'kW vs kWh: the difference behind your power bill and an electric car',
   short: 'kW vs kWh explained',
