@@ -2,6 +2,105 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'cost-to-run-a-car-australia',
+  title: 'What it really costs to run a car in Australia',
+  short: 'What it costs to run a car',
+  desc: 'Fuel or charging, rego, insurance, servicing, tyres and depreciation, added up per year and per km for a petrol, hybrid and electric small SUV, using December 2026 prices.',
+  cat: 'Cars & Energy',
+  date: '2026-12-16',
+  tools: [
+    ['https://ev.ozbox.org/total-cost/', 'EV vs petrol total cost calculator'],
+    ['https://ev.ozbox.org/running-costs/', 'EV running costs calculator'],
+    ['https://ev.ozbox.org/charging-cost-by-state/', 'EV charging cost by state'],
+    ['https://ev.ozbox.org/novated-lease/', 'Novated lease calculator'],
+  ],
+  body: `<p class="lede">Most people judge a car's running cost by what they pay at the bowser. Fuel is a big cost, but it usually isn't the biggest. Once you add rego, insurance, servicing, tyres and the value the car loses each year, a typical small SUV costs <strong>around $7,500 to $8,200 a year</strong> to own, or roughly 50 to 55 cents for every kilometre driven.</p>
+
+<h2>The three cars</h2>
+<p>To compare like with like, we use three similar small SUVs, each driven 15,000 km a year and registered in Queensland:</p>
+<ul>
+<li><strong>Petrol:</strong> bought for $35,000, using 7.5 litres per 100 km.</li>
+<li><strong>Hybrid (self-charging):</strong> bought for $40,000, using 4.5 litres per 100 km.</li>
+<li><strong>Electric:</strong> bought for $42,000, using 17 kWh per 100 km from the wall, including charging losses.</li>
+</ul>
+<p>These are representative figures, not any particular model. Your own car, driving and location will shift every line below, so treat this as a framework rather than a quote.</p>
+
+<h2>Fuel and charging</h2>
+<p>Australian petrol prices have swung hard in 2026. Wholesale prices hit record highs earlier in the year during the Middle East conflict, then fell back. In the week to 6 December, the national average for regular unleaded was <strong>194.4 cents a litre</strong>. We use $1.95 a litre.</p>
+<ul>
+<li>Petrol: 1,125 litres a year × $1.95 = <strong>$2,194</strong></li>
+<li>Hybrid: 675 litres a year × $1.95 = <strong>$1,316</strong></li>
+</ul>
+<p>For electricity, household rates in 2026 mostly sit between 30 and 35 cents per kWh on a standard flat-rate plan. What an EV costs to charge depends heavily on <em>where</em> and <em>when</em> you charge:</p>
+<ul>
+<li>Home, flat rate 32c/kWh: 2,550 kWh × $0.32 = <strong>$816</strong></li>
+<li>Home, off-peak or solar-soaked, about 15c/kWh: <strong>$383</strong></li>
+<li>Mostly public fast chargers, about 60c/kWh: <strong>$1,530</strong></li>
+</ul>
+<p>An EV owner who can't charge at home and relies on fast chargers pays more than the hybrid owner does for fuel. Charging at home, especially off-peak or from your own solar, is where most of an EV's running-cost advantage comes from.</p>
+
+<h2>Registration</h2>
+<p>Queensland charges rego by cylinder count, and electric cars go in the cheapest group. As at 1 October 2026, a four-cylinder car costs <strong>$864.50 to $880.50</strong> a year including CTP insurance, and an electric car costs <strong>$782.15 to $798.15</strong>. We use $870 for the petrol and hybrid and $790 for the EV. Other states set rego differently, so the gap may be smaller or larger where you live.</p>
+
+<h2>Insurance</h2>
+<p>Comprehensive insurance varies enormously with your age, postcode, driving history and excess, so any single figure is a guess. We assume $1,300 a year for the petrol car, $1,350 for the hybrid and $1,500 for the EV. EVs often cost a little more to insure because repairs and parts can be dearer. Get quotes on the exact model before you buy. The difference between insurers can be larger than the difference between cars.</p>
+
+<h2>Servicing and tyres</h2>
+<p>EVs have no oil, spark plugs or timing belts, so scheduled servicing is cheaper. We assume about $450 a year for the petrol and hybrid and $250 for the EV. Hybrids often need little more servicing than a petrol car, and their brakes last longer because regenerative braking does much of the work.</p>
+<p>Tyres go the other way. EVs are heavier and deliver torque instantly, so tyres tend to wear faster. Assuming a set of four costs $800, and lasts 45,000 km on the petrol and hybrid but 35,000 km on the EV, tyres cost about <strong>$267</strong> and <strong>$343</strong> a year respectively.</p>
+
+<h2>Depreciation: the cost nobody sees</h2>
+<p>Depreciation is the value your car loses each year. You don't pay it as a bill, but you feel it when you sell. For most new cars it is the <strong>largest single cost</strong>.</p>
+<p>We assume over five years the petrol car loses 45% of its value, the hybrid 40% (hybrids have held value well), and the EV 50% (EV resale values have been weaker as new models get cheaper and better). Spread over five years, that's about <strong>$3,150</strong>, <strong>$3,200</strong> and <strong>$4,200</strong> a year. These percentages are assumptions. Used-car prices move with the market, and EV resale in particular is hard to predict.</p>
+
+<h2>Adding it all up</h2>
+<table>
+<thead><tr><th>Per year, 15,000 km</th><th>Petrol</th><th>Hybrid</th><th>EV (home, 32c)</th></tr></thead>
+<tbody>
+<tr><td>Fuel or charging</td><td>$2,194</td><td>$1,316</td><td>$816</td></tr>
+<tr><td>Rego incl. CTP (Qld)</td><td>$870</td><td>$870</td><td>$790</td></tr>
+<tr><td>Insurance</td><td>$1,300</td><td>$1,350</td><td>$1,500</td></tr>
+<tr><td>Servicing</td><td>$450</td><td>$450</td><td>$250</td></tr>
+<tr><td>Tyres</td><td>$267</td><td>$267</td><td>$343</td></tr>
+<tr><td><strong>Running costs</strong></td><td><strong>$5,081</strong></td><td><strong>$4,253</strong></td><td><strong>$3,699</strong></td></tr>
+<tr><td>Depreciation</td><td>$3,150</td><td>$3,200</td><td>$4,200</td></tr>
+<tr><td><strong>Total per year</strong></td><td><strong>$8,231</strong></td><td><strong>$7,453</strong></td><td><strong>$7,899</strong></td></tr>
+<tr><td><strong>Cents per km</strong></td><td><strong>55c</strong></td><td><strong>50c</strong></td><td><strong>53c</strong></td></tr>
+</tbody>
+</table>
+<p>A few things stand out:</p>
+<ul>
+<li><strong>On running costs alone, the EV is cheapest</strong>: about $1,400 a year less than the petrol car. With off-peak or solar charging, the gap grows to about $1,800.</li>
+<li><strong>Depreciation evens things out.</strong> The EV's higher price and faster value loss cancel much of its running-cost saving. In this example the hybrid comes out cheapest overall, but the three are within about $800 a year of each other.</li>
+<li><strong>Fuel is less than a third of the total</strong> for the petrol car, and under a seventh for the EV.</li>
+</ul>
+<p>Finance isn't included. If you borrow to buy the car, interest adds to all three, and more to the dearer ones. A five-year $40,000 car loan at 8% costs roughly $2,900 in interest in its first year.</p>
+
+<h2>What changes the answer</h2>
+<ul>
+<li><strong>How far you drive.</strong> Depreciation, rego and insurance barely change with distance, while fuel scales with it. The more you drive, the more a cheap-to-run car pays off. At 25,000 km a year, the EV and hybrid pull further ahead of petrol.</li>
+<li><strong>Where you charge.</strong> As shown above, the EV's charging bill can be anywhere from under $400 to over $1,500 a year.</li>
+<li><strong>Fuel prices.</strong> Every 20-cent rise in petrol adds about $225 a year to the petrol car and $135 to the hybrid.</li>
+<li><strong>Road user charges.</strong> EV drivers currently pay no fuel excise. Several states, including NSW and WA, have proposed per-kilometre charges for EVs of roughly 2.5 to 3 cents per km, although timing keeps shifting. At 3c/km that would add about $450 a year to our EV.</li>
+<li><strong>Novated leasing.</strong> Battery EVs under the luxury car tax threshold are currently exempt from fringe benefits tax when salary packaged, which can change the picture dramatically for employees who can use it. <a href="https://ev.ozbox.org/ev-fbt-changes-2027/">Changes to that exemption are planned from 2027</a>.</li>
+<li><strong>Buying used.</strong> A two- or three-year-old car has already taken the steepest part of its depreciation, which can make the total much lower for any type.</li>
+</ul>
+
+<h2>Work out your own numbers</h2>
+<p>Swap in your own price, distance, fuel price and electricity rate with the <a href="https://ev.ozbox.org/total-cost/">EV vs petrol total cost calculator</a>. To see how much charging would cost on your power plan, try the <a href="https://ev.ozbox.org/running-costs/">running costs calculator</a> or the <a href="https://ev.ozbox.org/charging-cost-by-state/">charging cost by state</a> page.</p>
+
+<h2>Sources</h2>
+<ul class="sources">
+<li>Australian Institute of Petroleum, national average unleaded price for the week ending 6 December 2026, as reported by <a href="https://wisevoter.com/world/au/2026/12/10/australia-unleaded-petrol-price-falls-december-2026">WiseVoter</a>; <a href="https://aip.com.au/pricing/terminal-gate-prices/">AIP terminal gate prices</a></li>
+<li>Electricity usage rates of 30–35c/kWh in 2026: <a href="https://www.mozo.com.au/best/energy.html">Mozo, citing AER reference data</a></li>
+<li>Queensland registration fees as at 1 October 2026: <a href="https://www.qld.gov.au/transport/registration/costs/fees">Queensland Government</a></li>
+<li>Proposed EV road user charges: <a href="https://www.nsw.gov.au/driving-boating-and-transport/road-user-charge">NSW Government</a>; <a href="https://www.whichcar.com.au/?p=522211">WhichCar on the WA charge</a></li>
+<li>Whole-of-life running costs for specific models: <a href="https://www.racq.com.au/articles/car-reviews/2026-racq-vehicle-operating-costs-report">RACQ 2026 Vehicle Operating Costs report</a></li>
+</ul>
+
+<p class="note">This article is general information, not financial advice. Insurance, servicing, tyre and depreciation figures are illustrative assumptions, not quotes. Prices are as at mid-December 2026 and change often.</p>`,
+},
+{
   slug: 'probability-puzzles-that-fool-everyone',
   title: 'Four probability puzzles that fool almost everyone',
   short: 'Four probability puzzles',
