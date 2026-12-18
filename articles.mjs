@@ -2,6 +2,80 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'why-lottery-jackpots-jackpot',
+  title: 'Why lottery jackpots jackpot, and what it means for your odds',
+  short: 'Why lottery jackpots jackpot',
+  desc: 'How Australian lottery jackpots roll over, why huge jackpots sell far more tickets and get split more often, and how much each dollar is really worth at $5 million vs $150 million.',
+  cat: 'Odds & Probability',
+  date: '2026-12-18',
+  tools: [
+    ['https://lotto.ozbox.org/', 'Lotto odds calculator'],
+    ['https://lotto.ozbox.org/powerball/', 'Powerball odds'],
+    ['https://lotto.ozbox.org/oz-lotto/', 'Oz Lotto odds'],
+  ],
+  body: `<p class="lede">When the Powerball jackpot hits $100 million, queues form at newsagents that are empty in a normal week. Your chance of winning hasn't changed at all. What has changed is how much a winning ticket is worth, and how many other people are likely to be holding one too.</p>
+
+<h2>How a jackpot builds</h2>
+<p>Every lottery game sets aside part of each ticket's price as a prize pool, and splits that pool between divisions. In Powerball, Division 1 gets the biggest slice, about 31.5% of the prize pool. The rest is spread across the lower divisions, from matching all seven numbers without the Powerball down to two numbers plus the Powerball.</p>
+<p>If nobody matches all seven numbers and the Powerball, the Division 1 money isn't paid out. It rolls into the next draw and the next draw's Division 1 share is added on top. That is a <strong>jackpot</strong>. Lower divisions are paid every draw. Only the top prize keeps growing.</p>
+<p>The organisers also manage the advertised jackpot so it moves in round, attention-grabbing steps ($30 million, $50 million, $80 million), sometimes adding a big jump after a run of unwon draws. In October 2026, Powerball climbed to $100 million after five draws in a row without a Division 1 winner.</p>
+
+<h2>Why jackpots happen so often</h2>
+<p>A standard Powerball game has a <strong>1 in 134,490,400</strong> chance of winning Division 1. Even if millions of games are sold, there's a good chance nobody wins in any one draw.</p>
+<p>Suppose 12 million games are sold for a $5 million draw. If everyone picked numbers at random, the chance that <em>anyone</em> wins is only about 8.5%. Roughly eleven draws in twelve would roll over. So jackpots are not bad luck. With odds this long and a few million entries, rolling over is the normal outcome, and that's by design. Big jackpots sell tickets.</p>
+
+<h2>Bigger jackpots, more tickets, more sharing</h2>
+<p>Sales rise steeply with the jackpot. People who never play buy a ticket "because it's so big", syndicates form at work, and regular players buy more games. More tickets means:</p>
+<ul>
+<li>The jackpot is more likely to be won, because more combinations are covered.</li>
+<li>If <em>you</em> win, you're more likely to <strong>share</strong> the prize with other winners.</li>
+</ul>
+<p>The prize is split equally between everyone who wins Division 1. Two winners got $50 million each when Powerball's pool reached $100 million in August 2018. So a ticket's real value isn't the advertised jackpot. It's the jackpot divided by however many people you'd share it with.</p>
+
+<h2>What a dollar is really worth</h2>
+<p>Here's a rough model of one Powerball game at different jackpot sizes. Ticket sales are our own illustrative estimates, and we assume everyone picks random numbers. A standard game costs about $1.58 including the retailer's commission (the base price is $1.40 per game).</p>
+<table>
+<thead><tr><th>Advertised jackpot</th><th>Games sold (estimate)</th><th>Chance someone wins</th><th>Your expected prize if you win</th><th>Division 1 value per $1 spent</th></tr></thead>
+<tbody>
+<tr><td>$5 million</td><td>12 million</td><td>8.5%</td><td>$4.8 million</td><td>2c</td></tr>
+<tr><td>$20 million</td><td>20 million</td><td>14%</td><td>$18.6 million</td><td>9c</td></tr>
+<tr><td>$50 million</td><td>40 million</td><td>26%</td><td>$43 million</td><td>20c</td></tr>
+<tr><td>$100 million</td><td>90 million</td><td>49%</td><td>$73 million</td><td>34c</td></tr>
+<tr><td>$150 million</td><td>140 million</td><td>65%</td><td>$93 million</td><td>44c</td></tr>
+</tbody>
+</table>
+<p>How to read it: at a $100 million jackpot, the chance of winning Division 1 is still 1 in 134 million. If you did win, you'd expect to share with some other winners about half the time, so the expected payout is about $73 million rather than $100 million. Multiply the chance by the payout, and each dollar you spend "buys" about 34 cents of Division 1 value.</p>
+<p>Two things stand out:</p>
+<ul>
+<li><strong>Big jackpots really are better value</strong>, per dollar, than small ones. The prize grows much faster than the sharing does.</li>
+<li><strong>They still lose money on average.</strong> Even at $150 million, Division 1 returns well under half of what you pay. The lower divisions add some more back, but the whole prize pool is only a share of sales. In the long run, every ticket costs more than it returns.</li>
+</ul>
+
+<h2>Popular numbers make sharing worse</h2>
+<p>The model above assumes everyone picks at random. Real players don't. Thousands of people play birthdays (numbers 1 to 31), lucky 7s, patterns on the ticket, or last week's winning numbers. If the winning numbers happen to be popular ones, the jackpot can be split many ways.</p>
+<p>You can't change your odds of winning. Every combination is equally likely. But you can slightly improve your <em>expected share</em> by avoiding popular picks: use numbers above 31, avoid neat patterns, or take a QuickPick, which is random. It's a small edge on a very small chance, but it's the only legitimate one there is.</p>
+
+<h2>What about tax?</h2>
+<p>In Australia, lottery prizes are generally not taxed as income, and Division 1 is paid as a lump sum rather than an annual instalment. That's one reason Australian jackpots compare well with US ones, where an advertised "billion dollar" prize is an annuity paid over decades and shrinks a lot after tax. The interest earned once you invest the winnings is taxable as usual.</p>
+
+<h2>Putting the odds in perspective</h2>
+<p>A 1 in 134 million chance is hard to picture. If you played one Powerball game every week for 60 years, about 3,100 games in all, your chance of ever winning Division 1 would be about <strong>1 in 43,000</strong>. Buying ten games a week for 60 years only brings that to around 1 in 4,300.</p>
+<p>So the healthiest way to see a lottery ticket is as a few dollars of entertainment, a chance to daydream, rather than a financial plan. A bigger jackpot makes the daydream bigger and each ticket slightly better value, but it doesn't make playing profitable.</p>
+
+<h2>Check the odds for each game</h2>
+<p>The <a href="https://lotto.ozbox.org/">lotto odds calculator</a> shows the chance of every division for Powerball, Oz Lotto, Saturday Lotto and Set for Life, for standard and system entries.</p>
+
+<p class="note"><strong>Gamble responsibly.</strong> Lotteries should be fun and affordable. If gambling is causing problems for you or someone you know, free, confidential help is available 24/7 from Gambling Help Online on <strong>1800 858 858</strong> or at <a href="https://www.gamblinghelponline.org.au/">gamblinghelponline.org.au</a>.</p>
+
+<h2>Sources</h2>
+<ul class="sources">
+<li>Powerball Division 1 odds and prize pool shares: <a href="https://www.powerball.net/australia/prizes">powerball.net</a>; <a href="https://lotterywest.wa.gov.au/games/powerball">Lotterywest</a></li>
+<li>Powerball game price: <a href="https://www.lotterywest.wa.gov.au/games/powerball-update">Lotterywest Powerball update</a></li>
+<li>October 2026 $100 million jackpot: <a href="https://www.ibtimes.co.uk/australia-powerball-jackpot-reaches-100-million-1824676">IBTimes</a></li>
+<li>Past Powerball jackpots: <a href="https://en.wikipedia.org/wiki/Powerball_(Australia)">Wikipedia</a></li>
+</ul>`,
+},
+{
   slug: 'cost-to-run-a-car-australia',
   title: 'What it really costs to run a car in Australia',
   short: 'What it costs to run a car',
