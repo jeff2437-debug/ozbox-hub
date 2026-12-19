@@ -45,6 +45,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['19 Dec 2026', 'https://paradox.ozbox.org/ramp-metering/', 'Ramp metering: why signals make motorways faster'],
   ['19 Dec 2026', 'https://paradox.ozbox.org/secretary-problem/', 'The secretary problem: the 37% rule'],
   ['18 Dec 2026', 'https://ozbox.org/articles/why-lottery-jackpots-jackpot/', 'Why lottery jackpots jackpot'],
   ['16 Dec 2026', 'https://ozbox.org/articles/cost-to-run-a-car-australia/', 'What it really costs to run a car in Australia'],
