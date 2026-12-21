@@ -2,6 +2,107 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'how-to-spot-a-misleading-statistic',
+  title: 'How to spot a misleading statistic',
+  short: 'Spotting misleading statistics',
+  desc: 'Relative vs absolute risk, averages vs medians, cherry-picked time frames, survivorship bias, Simpson\'s paradox and truncated chart axes, each with a simple example.',
+  cat: 'Odds & Probability',
+  date: '2026-12-21',
+  tools: [
+    ['https://paradox.ozbox.org/simpsons-paradox/', "Simpson's paradox simulator"],
+    ['https://paradox.ozbox.org/false-positive-paradox/', 'The false positive paradox'],
+    ['https://paradox.ozbox.org/regression-to-the-mean/', 'Regression to the mean'],
+    ['https://paradox.ozbox.org/will-rogers-phenomenon/', 'The Will Rogers phenomenon'],
+  ],
+  body: `<p class="lede">Most misleading statistics aren't false. The numbers are usually right, but they're chosen, framed or drawn in a way that points you towards the wrong conclusion. Here are six of the most common tricks, each with a simple made-up example, and the question to ask when you see one.</p>
+
+<h2>1. Relative risk without absolute risk</h2>
+<p>"Eating X <strong>doubles</strong> your risk of disease Y." It sounds alarming. But double what?</p>
+<p>If the risk goes from 1 in 10,000 to 2 in 10,000, that's a 100% increase in <em>relative</em> risk, but the <em>absolute</em> risk has gone up by just 1 in 10,000, or 0.01 percentage points. If the risk goes from 10% to 20%, that's the same "doubling" and a much bigger deal.</p>
+<table>
+<thead><tr><th></th><th>Before</th><th>After</th><th>Relative change</th><th>Absolute change</th></tr></thead>
+<tbody>
+<tr><td>Rare outcome</td><td>1 in 10,000</td><td>2 in 10,000</td><td>+100%</td><td>+1 person in 10,000</td></tr>
+<tr><td>Common outcome</td><td>1,000 in 10,000</td><td>2,000 in 10,000</td><td>+100%</td><td>+1,000 people in 10,000</td></tr>
+</tbody>
+</table>
+<p>The same trick works in reverse: a medicine that "cuts the risk by 50%" might take it from 2% to 1%. Both numbers are true, but the absolute one tells you how much it matters to you.</p>
+<p><strong>Ask:</strong> out of how many people, before and after?</p>
+
+<h2>2. The average that nobody earns</h2>
+<p>Ten people work at a small company. Nine earn $60,000 and the owner earns $1,060,000. The <strong>average (mean)</strong> salary is $160,000, which is true, and also more than nine of the ten people earn.</p>
+<p>The <strong>median</strong>, the middle value when everyone is lined up in order, is $60,000. That's much closer to what a typical person there earns.</p>
+<p>Whenever a few very large values pull a total up, as with incomes, house prices, wealth or the size of insurance claims, the average and the median can tell completely different stories. That's why house prices are usually reported as medians.</p>
+<p><strong>Ask:</strong> is that the mean or the median, and are a few huge values dragging it?</p>
+
+<h2>3. The cherry-picked time frame</h2>
+<p>A fund advertises "up 40% since March!" Here's its made-up history:</p>
+<table>
+<thead><tr><th>Date</th><th>Unit price</th></tr></thead>
+<tbody>
+<tr><td>January</td><td>$1.50</td></tr>
+<tr><td>March (the low point)</td><td>$1.00</td></tr>
+<tr><td>December</td><td>$1.40</td></tr>
+</tbody>
+</table>
+<p>From March to December it really did rise 40%. From January to December it fell about 7%. Choosing the starting point after a crash makes almost anything look like a winner, and choosing a peak makes almost anything look like a failure.</p>
+<p><strong>Ask:</strong> why does the period start and end there, and what does a longer window show?</p>
+
+<h2>4. Survivorship bias</h2>
+<p>"Old houses were built to last. Look how many 100-year-old Queenslanders are still standing." But you only see the old houses that survived. The badly built ones from 1925 fell down, rotted or were demolished decades ago.</p>
+<p>The same thing happens with investment funds (the worst ones close, so the survivors' average looks great), business advice ("successful founders all dropped out of uni", but so did many who failed), and even WWII bombers. Engineers studying bullet holes on planes that came back realised the armour belonged where the holes <em>weren't</em>, because planes hit there didn't return.</p>
+<p><strong>Ask:</strong> what happened to the ones you can't see?</p>
+
+<h2>5. Simpson's paradox: the trend that flips</h2>
+<p>Two surgeons each did 300 operations. Here are their (made-up) success rates:</p>
+<table>
+<thead><tr><th></th><th>Routine cases</th><th>Complex cases</th><th>Overall</th></tr></thead>
+<tbody>
+<tr><td>Dr A</td><td>95 of 100 (95%)</td><td>120 of 200 (60%)</td><td>215 of 300 (72%)</td></tr>
+<tr><td>Dr B</td><td>180 of 200 (90%)</td><td>50 of 100 (50%)</td><td>230 of 300 (77%)</td></tr>
+</tbody>
+</table>
+<p>Dr A has the better success rate on routine cases <em>and</em> on complex cases, yet Dr B has the better rate overall. There's no mistake in the numbers. Dr A takes on twice as many complex cases, and complex cases fail more often, which drags Dr A's overall figure down.</p>
+<p>A league table of "overall success rates" would rank the better surgeon second. The same reversal turns up in university admissions, drug trials and school results.</p>
+<p><strong>Ask:</strong> are the groups being compared made up of the same mix? <a href="https://paradox.ozbox.org/simpsons-paradox/">Try Simpson's paradox for yourself</a>.</p>
+
+<h2>6. The truncated chart axis</h2>
+<p>Two charts of the same numbers: sales rose from 102 to 106 units, about 4%.</p>
+<div class="charts" style="display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0">
+<figure style="margin:0;flex:1;min-width:220px"><svg viewBox="0 0 220 170" role="img" aria-label="Bar chart with the axis starting at 100: the second bar looks three times taller">
+<line x1="40" y1="140" x2="210" y2="140" stroke="#888"/><line x1="40" y1="10" x2="40" y2="140" stroke="#888"/>
+<text x="34" y="144" font-size="11" text-anchor="end">100</text><text x="34" y="14" font-size="11" text-anchor="end">107</text>
+<rect x="65" y="102.9" width="50" height="37.1" fill="#4cc3ff"/><rect x="140" y="28.6" width="50" height="111.4" fill="#0d2340"/>
+<text x="90" y="158" font-size="11" text-anchor="middle">Last year</text><text x="165" y="158" font-size="11" text-anchor="middle">This year</text>
+</svg><figcaption>Axis starts at 100: looks like sales tripled.</figcaption></figure>
+<figure style="margin:0;flex:1;min-width:220px"><svg viewBox="0 0 220 170" role="img" aria-label="Bar chart with the axis starting at zero: the two bars look almost the same">
+<line x1="40" y1="140" x2="210" y2="140" stroke="#888"/><line x1="40" y1="10" x2="40" y2="140" stroke="#888"/>
+<text x="34" y="144" font-size="11" text-anchor="end">0</text><text x="34" y="14" font-size="11" text-anchor="end">110</text>
+<rect x="65" y="19.5" width="50" height="120.5" fill="#4cc3ff"/><rect x="140" y="14.7" width="50" height="125.3" fill="#0d2340"/>
+<text x="90" y="158" font-size="11" text-anchor="middle">Last year</text><text x="165" y="158" font-size="11" text-anchor="middle">This year</text>
+</svg><figcaption>Axis starts at 0: a small rise, as it really was.</figcaption></figure>
+</div>
+<p>Starting a bar chart's axis above zero exaggerates differences, because readers judge bars by their length. (Line charts are different: they can reasonably zoom in, because readers look at the slope, but the axis labels should still make the scale obvious.)</p>
+<p><strong>Ask:</strong> where does the axis start, and what are the actual numbers?</p>
+
+<h2>Two more worth knowing</h2>
+<ul>
+<li><strong>Ignoring the base rate.</strong> A test that's "99% accurate" can still be wrong most of the time it says yes, if the thing it tests for is rare. See <a href="https://paradox.ozbox.org/false-positive-paradox/">the false positive paradox</a>.</li>
+<li><strong>Regression to the mean.</strong> Speed cameras installed after a record year of crashes will usually "work", because an unusually bad year tends to be followed by a more normal one anyway. See <a href="https://paradox.ozbox.org/regression-to-the-mean/">regression to the mean</a>.</li>
+</ul>
+
+<h2>A quick checklist</h2>
+<ol>
+<li>Out of how many? Look for the absolute numbers, not just percentages.</li>
+<li>Mean or median? Could a few extreme values be pulling it?</li>
+<li>Why this time period? What does a longer view show?</li>
+<li>Who's missing from the data?</li>
+<li>Are the groups being compared actually alike?</li>
+<li>Where does the chart's axis start?</li>
+</ol>
+<p>None of these require advanced maths, just the habit of asking one more question before accepting the headline.</p>`,
+},
+{
   slug: 'why-lottery-jackpots-jackpot',
   title: 'Why lottery jackpots jackpot, and what it means for your odds',
   short: 'Why lottery jackpots jackpot',
