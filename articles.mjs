@@ -289,6 +289,21 @@ export const ARTICLES = [
 </ul>
 <p>The prize is split equally between everyone who wins Division 1. Two winners got $50 million each when Powerball's pool reached $100 million in August 2018. So a ticket's real value isn't the advertised jackpot. It's the jackpot divided by however many people you'd share it with.</p>
 
+<h2>Australia's biggest lottery jackpots</h2>
+<p>All of Australia's biggest jackpots have been Powerball, and they show the sharing effect clearly: the largest prizes were often split.</p>
+<table>
+<thead><tr><th>Draw</th><th>Division 1 jackpot</th><th>Winning entries</th></tr></thead>
+<tbody>
+<tr><td>February 2024</td><td>$200 million (the record)</td><td>2, $100 million each</td></tr>
+<tr><td>October 2022</td><td>$160 million</td><td>3</td></tr>
+<tr><td>May 2024</td><td>$150 million</td><td>1, in Adelaide: the biggest individual win</td></tr>
+<tr><td>December 2026</td><td>$150 million</td><td>2, $75 million each</td></tr>
+<tr><td>January 2019</td><td>$107 million</td><td>1, in Sydney</td></tr>
+<tr><td>June 2025</td><td>$100 million</td><td>1, an unregistered ticket that had still not been claimed late in 2026</td></tr>
+</tbody>
+</table>
+<p>The record $200 million draw came after six weeks in a row with no Division 1 winner. Its two winners held a 50-game QuickPick and a ticket bought by a Queensland woman. If you buy a ticket for a big draw, registering it with your account means you can't miss a prize like the unclaimed one from June 2025.</p>
+
 <h2>What a dollar is really worth</h2>
 <p>Here's a rough model of one Powerball game at different jackpot sizes. Ticket sales are our own illustrative estimates, and we assume everyone picks random numbers. A standard game costs about $1.58 including the retailer's commission (the base price is $1.40 per game).</p>
 <table>
@@ -329,7 +344,7 @@ export const ARTICLES = [
 <li>Powerball Division 1 odds and prize pool shares: <a href="https://www.powerball.net/australia/prizes">powerball.net</a>; <a href="https://lotterywest.wa.gov.au/games/powerball">Lotterywest</a></li>
 <li>Powerball game price: <a href="https://www.lotterywest.wa.gov.au/games/powerball-update">Lotterywest Powerball update</a></li>
 <li>October 2026 $100 million jackpot: <a href="https://www.ibtimes.co.uk/australia-powerball-jackpot-reaches-100-million-1824676">IBTimes</a></li>
-<li>Past Powerball jackpots: <a href="https://en.wikipedia.org/wiki/Powerball_(Australia)">Wikipedia</a></li>
+<li>Past Powerball jackpots: <a href="https://en.wikipedia.org/wiki/Powerball_(Australia)">Wikipedia</a>; <a href="https://lotterywest.wa.gov.au/lotterywest/media-centre/powerball-makes-history-with-tonight2019s-200-million-jackpot">Lotterywest</a>; <a href="https://www.ozlotteries.com/blog/powerball-jackpots-to-150-million">Oz Lotteries</a>; <a href="https://thenightly.com.au/lifestyle/powerball-results-draw-1594-pair-of-aussies-win-75-million-each-after-splitting-record-150m--c-23249617">The Nightly</a></li>
 </ul>`,
 },
 {
