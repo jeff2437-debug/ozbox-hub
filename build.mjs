@@ -45,6 +45,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['22 Dec 2026', 'https://ozbox.org/articles/compound-interest-explained/', 'Compound interest: the number that runs your finances'],
   ['21 Dec 2026', 'https://ozbox.org/articles/how-to-spot-a-misleading-statistic/', 'How to spot a misleading statistic'],
   ['19 Dec 2026', 'https://paradox.ozbox.org/ramp-metering/', 'Ramp metering: why signals make motorways faster'],
   ['19 Dec 2026', 'https://paradox.ozbox.org/secretary-problem/', 'The secretary problem: the 37% rule'],

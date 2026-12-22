@@ -2,6 +2,162 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'compound-interest-explained',
+  title: 'Compound interest: the number that runs your finances',
+  short: 'Compound interest explained',
+  desc: 'How compounding works, the rule of 72, and why it builds savings and super but makes credit card debt snowball. Worked Australian examples and a calculator.',
+  cat: 'Money',
+  date: '2026-12-22',
+  tools: [
+    ['https://mortgage.ozbox.org/', 'Mortgage payoff calculator'],
+    ['https://mortgage.ozbox.org/extra-repayments/', 'Extra repayments calculator'],
+    ['https://mortgage.ozbox.org/pay-off-mortgage-in-10-15-or-20-years/', 'Pay off a mortgage in 10, 15 or 20 years'],
+    ['/articles/paying-off-a-loan-faster/', 'The maths of paying off a loan faster'],
+  ],
+  body: `<p class="lede">Compound interest is interest on interest. On its own that sounds minor, but over decades it decides how big your super gets, how long your home loan takes and how fast a credit card balance grows. It works the same way in both directions. Here's how it works, with worked Australian examples and a calculator to try your own numbers.</p>
+
+<h2>Simple interest vs compound interest</h2>
+<p>Put $10,000 somewhere that pays 5% a year.</p>
+<p>With <strong>simple interest</strong>, you earn 5% of the original $10,000, which is $500, every year. After 30 years you have $10,000 + 30 × $500 = $25,000.</p>
+<p>With <strong>compound interest</strong>, each year's interest is added to the balance, and next year's 5% is worked out on the bigger amount. Year one pays $500, year two pays $525, year three about $551, and so on.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>After</th><th>Simple interest</th><th>Compound interest</th><th>Difference</th></tr></thead>
+<tbody>
+<tr><td>1 year</td><td>$10,500</td><td>$10,500</td><td>$0</td></tr>
+<tr><td>5 years</td><td>$12,500</td><td>$12,763</td><td>$263</td></tr>
+<tr><td>10 years</td><td>$15,000</td><td>$16,289</td><td>$1,289</td></tr>
+<tr><td>20 years</td><td>$20,000</td><td>$26,533</td><td>$6,533</td></tr>
+<tr><td>30 years</td><td>$25,000</td><td>$43,219</td><td>$18,219</td></tr>
+</tbody>
+</table></div>
+<p>For the first few years the two are almost the same. Then the gap opens up quickly. Simple interest grows in a straight line, while compound interest grows by the same <em>percentage</em> each year, so the dollar amounts keep getting bigger. The formula is:</p>
+<p class="formula">balance = starting amount × (1 + rate)<sup>years</sup> = $10,000 × 1.05<sup>30</sup> = $43,219</p>
+
+<h2>How often it compounds</h2>
+<p>Interest can be added yearly, quarterly, monthly or daily. The more often it's added, the sooner it starts earning interest of its own. Here's $10,000 at 5% a year for 10 years:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Interest added</th><th>After 10 years</th><th>Effective yearly rate</th></tr></thead>
+<tbody>
+<tr><td>Yearly</td><td>$16,289</td><td>5.00%</td></tr>
+<tr><td>Quarterly</td><td>$16,436</td><td>5.09%</td></tr>
+<tr><td>Monthly</td><td>$16,470</td><td>5.12%</td></tr>
+<tr><td>Daily</td><td>$16,487</td><td>5.13%</td></tr>
+</tbody>
+</table></div>
+<p>The difference is real but small. The rate and the number of years matter far more than how often interest is added. When comparing savings accounts, look at the rate first, and remember that a high "bonus" rate often depends on conditions such as depositing a set amount each month.</p>
+
+<h2>The rule of 72</h2>
+<p>A handy shortcut: divide 72 by the yearly interest rate to get roughly how many years it takes for money to double.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Rate per year</th><th>Rule of 72</th><th>Exact doubling time</th></tr></thead>
+<tbody>
+<tr><td>2%</td><td>36 years</td><td>35.0 years</td></tr>
+<tr><td>3%</td><td>24 years</td><td>23.4 years</td></tr>
+<tr><td>4%</td><td>18 years</td><td>17.7 years</td></tr>
+<tr><td>6%</td><td>12 years</td><td>11.9 years</td></tr>
+<tr><td>8%</td><td>9 years</td><td>9.0 years</td></tr>
+<tr><td>10%</td><td>7.2 years</td><td>7.3 years</td></tr>
+<tr><td>20%</td><td>3.6 years</td><td>3.8 years</td></tr>
+</tbody>
+</table></div>
+<p>It's accurate to within a few months for everyday rates. (The exact figure comes from logarithms; 72 is used because it's close to the right answer and divides neatly by 2, 3, 4, 6, 8, 9 and 12.)</p>
+<p>The rule works for anything that grows by a steady percentage. At 3% inflation, prices double in about 24 years. A credit card balance at 20% doubles in under four years if nothing is paid off. And at 6% a year, money doubles roughly every 12 years, so over 36 years it doubles three times: $10,000 becomes about $80,000.</p>
+
+<h2>Time is the biggest ingredient</h2>
+<p>Because compounding speeds up as the years go on, <em>when</em> money goes in matters more than almost anything else. Compare two savers who each put $200 a month into an investment earning 7% a year:</p>
+<ul>
+<li><strong>Saver A</strong> starts at 25, stops at 35 and never adds another cent. Total paid in: $24,000.</li>
+<li><strong>Saver B</strong> starts at 35 and keeps going until 67. Total paid in: $76,800.</li>
+</ul>
+<div class="tablewrap"><table>
+<thead><tr><th></th><th>Paid in</th><th>Balance at 67</th></tr></thead>
+<tbody>
+<tr><td>Saver A (age 25 to 35 only)</td><td>$24,000</td><td>$323,000</td></tr>
+<tr><td>Saver B (age 35 to 67)</td><td>$76,800</td><td>$286,000</td></tr>
+<tr><td>Both (age 25 to 67)</td><td>$100,800</td><td>$609,000</td></tr>
+</tbody>
+</table></div>
+<p>Saver A paid in less than a third as much and still ends up ahead, because A's money had an extra ten years to compound. Real investments don't earn a smooth 7% every year, but the pattern holds: early dollars do the heavy lifting.</p>
+
+<h2>Super: compounding over a whole career</h2>
+<p>Superannuation is where most Australians feel compounding most. Since 1 July 2025 employers pay 12% of ordinary earnings into super. On an $80,000 salary that's $9,600 a year, or about $8,160 after the 15% contributions tax.</p>
+<p>Keep that up for 40 years (ignoring pay rises and inflation to keep it simple) and the contributions add up to $326,400. Here's what the balance could look like at two different rates of return after fees and tax:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Return per year</th><th>Contributions</th><th>Balance after 40 years</th><th>Earned by compounding</th></tr></thead>
+<tbody>
+<tr><td>6%</td><td>$326,400</td><td>$1,262,900</td><td>$936,500</td></tr>
+<tr><td>5%</td><td>$326,400</td><td>$985,700</td><td>$659,300</td></tr>
+</tbody>
+</table></div>
+<p>Two things stand out. Most of the final balance is growth, not contributions. And a single percentage point, which is roughly the gap between a low-fee fund and a high-fee one, is worth about $277,000 by the end. Fees compound too, against you, which is why a small-looking yearly fee can matter so much over a career.</p>
+
+<h2>When compounding works against you</h2>
+<p>Everything above applies in reverse when you owe money. Interest that isn't paid off gets added to the balance, and then it attracts interest of its own.</p>
+<h3>Credit cards</h3>
+<p>Australian credit cards commonly charge around 20% a year on purchases, worked out daily and charged monthly. Once you carry a balance, the interest-free days usually stop as well. Here's a $5,000 balance at 20%, with no new spending, paid off in different ways:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Monthly repayment</th><th>Time to clear $5,000</th><th>Interest paid</th></tr></thead>
+<tbody>
+<tr><td>Minimum: 2% of the balance (at least $25)</td><td>40 years 6 months</td><td>$18,500</td></tr>
+<tr><td>Minimum: 3% of the balance (at least $25)</td><td>14 years 10 months</td><td>$5,400</td></tr>
+<tr><td>Fixed $200 a month</td><td>2 years 9 months</td><td>$1,500</td></tr>
+<tr><td>Fixed $500 a month</td><td>1 year</td><td>$500</td></tr>
+</tbody>
+</table></div>
+<p>At 20% a year, interest is about 1.7% of the balance each month. A 2% minimum repayment barely gets ahead of it, so the balance shrinks very slowly and the minimum shrinks with it. That's why your credit card statement shows how long it would take to pay off the balance making only minimum repayments. Paying a fixed amount, even a modest one, cuts years off.</p>
+<h3>Home loans</h3>
+<p>A home loan charges interest on the balance each month too, but your regular repayment covers that interest plus a bit of principal, so the interest never piles up on itself. That's the point of a principal and interest loan. Even so, at 6% over 30 years, total interest can be more than the amount borrowed. Every extra dollar you pay stops that dollar being charged interest for the rest of the loan, which is compounding working for you. <a href="/articles/paying-off-a-loan-faster/">The maths of paying off a loan faster</a> walks through this, and the <a href="https://mortgage.ozbox.org/">ozbox mortgage calculator</a> shows it for your own loan.</p>
+
+<h2>Inflation: the quiet compounding</h2>
+<p>Prices compound as well. At 3% inflation, in 10 years $100 will buy only what about $74 buys today, and in 20 years only what about $55 buys today. Cash that earns less than inflation is shrinking in real terms, even while the balance goes up.</p>
+<p>A useful rough guide is the <strong>real return</strong>: your interest rate minus inflation. A savings account at 5% with 3% inflation grows your buying power by about 2% a year, and a little less once tax on the interest is taken out. In Australia, interest on savings is taxed at your marginal rate, which slows compounding. Super's lower tax rate is a big part of why it grows faster.</p>
+
+<h2>Try your own numbers</h2>
+<div id="ci-calc" style="background:#fff;border:1px solid #d8e0ea;border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.7rem">
+<label>Starting amount ($)<br><input id="ci-p" type="number" inputmode="decimal" min="0" step="100" value="10000" style="width:100%;padding:.4rem;font:inherit"></label>
+<label>Added each month ($)<br><input id="ci-m" type="number" inputmode="decimal" min="0" step="10" value="200" style="width:100%;padding:.4rem;font:inherit"></label>
+<label>Interest rate (% a year)<br><input id="ci-r" type="number" inputmode="decimal" min="0" max="50" step="0.1" value="5" style="width:100%;padding:.4rem;font:inherit"></label>
+<label>Years<br><input id="ci-y" type="number" inputmode="numeric" min="1" max="60" step="1" value="20" style="width:100%;padding:.4rem;font:inherit"></label>
+</div>
+<p id="ci-out" aria-live="polite" style="margin:.9rem 0 0"></p>
+<div class="tablewrap"><table id="ci-tab"></table></div>
+<p class="small">Interest is added monthly at a steady rate. Real returns go up and down, and fees and tax are not included.</p>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var fmt=function(x){return '$'+Math.round(x).toLocaleString('en-AU')};
+  function run(){
+    var p=Math.max(0,+$('ci-p').value||0), m=Math.max(0,+$('ci-m').value||0),
+        r=Math.max(0,+$('ci-r').value||0)/100, y=Math.min(60,Math.max(1,Math.round(+$('ci-y').value||1)));
+    var i=r/12, b=p, rows=[], step=y<=10?1:(y<=30?5:10);
+    for(var k=1;k<=y*12;k++){
+      b=b*(1+i)+m;
+      if(k%12===0&&((k/12)%step===0||k/12===y)){var yr=k/12, paid=p+m*k; rows.push('<tr><td>'+yr+'</td><td>'+fmt(paid)+'</td><td>'+fmt(b-paid)+'</td><td>'+fmt(b)+'</td></tr>');}
+    }
+    var paid=p+m*y*12;
+    var dbl=r>0?' At this rate, money doubles in about '+(Math.log(2)/(12*Math.log(1+i))).toFixed(1)+' years.':'';
+    $('ci-out').innerHTML='After '+y+' years: <strong>'+fmt(b)+'</strong>. You put in '+fmt(paid)+' and interest added '+fmt(b-paid)+'.'+dbl;
+    $('ci-tab').innerHTML='<thead><tr><th>Year</th><th>Paid in</th><th>Interest</th><th>Balance</th></tr></thead><tbody>'+rows.join('')+'</tbody>';
+  }
+  ['ci-p','ci-m','ci-r','ci-y'].forEach(function(id){$(id).addEventListener('input',run)});
+  run();
+})();
+</script>
+
+<h2>The short version</h2>
+<ol>
+<li>Compounding grows by a percentage, so it starts slowly and speeds up. Time matters more than anything.</li>
+<li>Divide 72 by the rate to estimate how many years it takes to double.</li>
+<li>Small rate differences, including fees, become large dollar differences over decades.</li>
+<li>Debt compounds too. Pay more than the minimum on credit cards, and clear high-rate debts first.</li>
+<li>Compare returns with inflation to see whether your money is really growing.</li>
+</ol>
+
+<p class="note">This article is general information, not financial advice. The figures are illustrative, calculated at steady rates with no fees or tax unless stated. Real investment returns vary from year to year, and your own super fund, card and loan terms will differ. Consider your own situation, or speak with a licensed adviser, before making decisions.</p>`,
+},
+{
   slug: 'how-to-spot-a-misleading-statistic',
   title: 'How to spot a misleading statistic',
   short: 'Spotting misleading statistics',
