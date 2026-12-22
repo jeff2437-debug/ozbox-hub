@@ -302,7 +302,7 @@ export const ARTICLES = [
 <tr><td>June 2025</td><td>$100 million</td><td>1, an unregistered ticket that had still not been claimed late in 2026</td></tr>
 </tbody>
 </table>
-<p>The record $200 million draw came after six weeks in a row with no Division 1 winner. Its two winners held a 50-game QuickPick and a ticket bought by a Queensland woman. If you buy a ticket for a big draw, registering it with your account means you can't miss a prize like the unclaimed one from June 2025.</p>
+<p>The record $200 million draw came after six weeks in a row with no Division 1 winner. One winning entry was a 50-game QuickPick bought online by a couple from Singleton in NSW; the other belonged to a Queensland woman. If you buy a ticket for a big draw, registering it with your account means you can't miss a prize like the unclaimed one from June 2025.</p>
 
 <h2>What a dollar is really worth</h2>
 <p>Here's a rough model of one Powerball game at different jackpot sizes. Ticket sales are our own illustrative estimates, and we assume everyone picks random numbers. A standard game costs about $1.58 including the retailer's commission (the base price is $1.40 per game).</p>
