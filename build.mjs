@@ -77,19 +77,19 @@ copyFileSync('src/logo.svg', `${OUT}/logo.svg`); copyFileSync('src/logo-black.sv
 
 const css = `.tablewrap{overflow-x:auto}
 .formula{font-variant-numeric:tabular-nums;background:#f4f7fb;border:1px solid #dbe3ee;border-radius:8px;padding:.5rem .8rem;overflow-x:auto;white-space:nowrap}table{width:100%;border-collapse:collapse;margin:.8rem 0;font-size:.95rem}th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid #d8e0ea}th{background:#e8eef6}.small{font-size:.88rem;color:#4a5b70}.tools{background:#fff;border:1px solid #d8e0ea;border-radius:12px;padding:.8rem 1.1rem;margin:1.6rem 0}.tools h2{margin:.2rem 0 .4rem;font-size:1.1rem}.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}.cat{background:#fff;border:1px solid #d8e0ea;border-radius:12px;padding:.8rem 1.1rem}.cat h3{margin:.2rem 0 .5rem}.cat ul{margin:0;padding-left:1.1rem}.crumbs{font-size:.9rem;color:#4a5b70}.meta{color:#4a5b70;font-size:.9rem}
-*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#0d2340;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:#0b5fa5}main{max-width:960px;margin:0 auto;padding:1.5rem 1rem 2rem}
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#0d2340;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#0b5fa5}main{max-width:960px;margin:0 auto;padding:1rem 1rem 1.5rem}
 .top{background:#fff;border-bottom:1px solid #dbe3ee}.top nav{max-width:960px;margin:0 auto;padding:.6rem 1rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
 .top a{text-decoration:none;font-weight:600}.top .brand{display:flex;align-items:center;gap:.5rem;color:#0d2340;margin-right:auto}.top .brand img{width:34px;height:34px}
-header.hero{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin:.5rem 0 1.5rem}header.hero img{width:120px;height:120px}
+header.hero{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.3rem;margin:.3rem 0 1.1rem}header.hero img{width:96px;height:96px}
 h1{font-size:clamp(1.6rem,5vw,2.2rem);margin:0;line-height:1.15}.lede{margin:.4rem 0 0;color:#2e3f58;max-width:40rem}
-h2{font-size:1.35rem;margin:2rem 0 .6rem}
-.site{background:#fff;border:1px solid #dbe3ee;border-radius:14px;padding:1.1rem 1.2rem;margin:0 0 1rem}
+h2{font-size:1.35rem;margin:1.5rem 0 .5rem}
+.site{background:#fff;border:1px solid #dbe3ee;border-radius:14px;padding:.9rem 1.1rem;margin:0 0 .8rem}
 .site .head{display:flex;gap:.9rem;align-items:flex-start}.site .head img{width:56px;height:56px;flex:none}
 .site h3{font-size:1.2rem;margin:.1rem 0 .2rem}.site h3 a{text-decoration:none}.site .head p{margin:0;color:#46566e;font-size:.95rem}
-.site ul{list-style:none;padding:0;margin:.9rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:.6rem 1.2rem}
+.site ul{list-style:none;padding:0;margin:.7rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:.6rem 1.2rem}
 .site li a{font-weight:600}.site li span{display:block;color:#5a6a80;font-size:.9rem;line-height:1.45}
-.prose{background:#fff;border:1px solid #dbe3ee;border-radius:14px;padding:1.2rem 1.4rem}.prose h2:first-child{margin-top:0}
+.prose{background:#fff;border:1px solid #dbe3ee;border-radius:14px;padding:1rem 1.2rem}.prose h2:first-child{margin-top:0}
 .new{list-style:none;padding:0;margin:0}.new li{padding:.35rem 0;border-bottom:1px solid #edf1f6}.new time{color:#5a6a80;font-size:.88rem;display:inline-block;min-width:7rem}
 footer{max-width:960px;margin:0 auto;padding:1rem 1rem 2rem;color:#5a6a80;font-size:.9rem}footer nav{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:.4rem}
 .shop-sale{background:#fff4d6;border-bottom:1px solid #ecd9a4;color:#3d2e05;font-size:.92rem;line-height:1.45}.shop-sale .wrap{max-width:960px;margin:0 auto;padding:.55rem 1rem}.shop-sale a{color:#9a1c1c;font-weight:700;white-space:nowrap}`;
@@ -123,7 +123,7 @@ ${body}
 
 const CATS = ['Odds & Probability', 'Money', 'Cars & Energy', 'Food'];
 const catBlocks = () => CATS.filter(c => ARTICLES.some(a => a.cat === c)).map(c => `<section class="cat"><h3>${c}</h3><ul>${ARTICLES.filter(a => a.cat === c).map(a => `<li><a href="/articles/${a.slug}/">${a.title}</a></li>`).join('')}</ul></section>`).join('');
-const home = `<header class="hero"><img src="/logo.svg" alt="ozbox logo" width="120" height="120"><div><h1>ozbox</h1>
+const home = `<header class="hero"><img src="/logo.svg" alt="ozbox logo" width="96" height="96"><div><h1>ozbox</h1>
 <p class="lede"><strong>Free Australian calculators and clear answers, with the numbers shown.</strong> Lotto odds, electric car costs, mortgage payoff,
 probability paradoxes and takeaway recipes made at home: each site takes an everyday question that comes down to numbers, works it out properly
 and explains how. No sign-ups, no paywalls, and nobody pays to be featured.</p></div></header>
