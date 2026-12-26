@@ -5,7 +5,7 @@ export const ARTICLES = [
   slug: 'australian-inventions-true-or-false',
   title: 'Australian inventions FAQ: what is true, partly true and false',
   short: 'Australian inventions FAQ',
-  desc: 'Did Australia invent Wi-Fi, the black box, MRI or GPS? Popular Australian invention claims checked one by one and sorted into true, partly true and false.',
+  desc: 'Did Australia invent Wi-Fi, the black box, MRI or GPS? Take the 10-question quiz, then see 21 popular Australian invention claims checked and sorted into true, partly true and false.',
   cat: 'History & Science',
   date: '2026-12-26',
   toolsTitle: 'Related reading',
@@ -21,33 +21,27 @@ export const ARTICLES = [
 <p><strong>Partly true</strong> means there is a real Australian link, but the popular claim goes too far. Usually an Australian improved something that already existed, or an Australian did the work overseas.</p>
 <p><strong>False</strong> means the invention was made elsewhere, by people with no real Australian connection.</p>
 
-<h2>Quick answers</h2>
-<div class="tablewrap"><table>
-<thead><tr><th>Claim: Australia invented...</th><th>Verdict</th></tr></thead>
-<tbody>
-<tr><td>The black box flight recorder</td><td>True</td></tr>
-<tr><td>The multi-channel cochlear implant (bionic ear)</td><td>True</td></tr>
-<tr><td>The polymer banknote</td><td>True</td></tr>
-<tr><td>The flu drug Relenza</td><td>True</td></tr>
-<tr><td>The ute</td><td>True</td></tr>
-<tr><td>The wine cask</td><td>True</td></tr>
-<tr><td>The dual-flush toilet</td><td>True</td></tr>
-<tr><td>The rotary clothesline (Hills Hoist)</td><td>True</td></tr>
-<tr><td>Spray-on skin</td><td>True</td></tr>
-<tr><td>Atomic absorption spectroscopy</td><td>True</td></tr>
-<tr><td>Grey-scale ultrasound imaging</td><td>True</td></tr>
-<tr><td>Wi-Fi</td><td>Partly true</td></tr>
-<tr><td>Google Maps</td><td>Partly true</td></tr>
-<tr><td>The pacemaker</td><td>Partly true</td></tr>
-<tr><td>Ultrasound</td><td>Partly true</td></tr>
-<tr><td>Penicillin</td><td>Partly true</td></tr>
-<tr><td>Refrigeration</td><td>Partly true</td></tr>
-<tr><td>The cervical cancer vaccine (Gardasil)</td><td>Partly true</td></tr>
-<tr><td>The tank</td><td>Partly true</td></tr>
-<tr><td>MRI scanning</td><td>False</td></tr>
-<tr><td>GPS</td><td>False</td></tr>
-</tbody>
-</table></div>
+<h2>Quiz: true, partly true or false?</h2>
+<p>Test yourself first. The quiz picks 10 claims at random from the 21 answered below.</p>
+<div id="iq" class="quiz" aria-live="polite"><p>The quiz needs JavaScript. All the answers are in the sections below.</p></div>
+<script>
+(function(){
+var D=[["Australia invented the black box flight recorder.", 0, "David Warren developed it in Melbourne in the 1950s."], ["Australia invented the bionic ear (the multi-channel cochlear implant).", 0, "Graeme Clark's Melbourne team fitted the first multi-channel implant in 1978."], ["Australia invented the polymer banknote.", 0, "The Reserve Bank, CSIRO and the University of Melbourne issued the first one in 1988."], ["Australia invented the flu drug Relenza.", 0, "CSIRO scientists in Melbourne first made it in 1989."], ["Australia invented the ute.", 0, "Lew Bandt designed it at Ford in Geelong, and it went on sale in 1934."], ["Australia invented the wine cask.", 0, "Tom Angove of Renmark came up with the bag-in-a-box cask in 1964."], ["Australia invented the dual-flush toilet.", 0, "Caroma released the first practical one in 1980."], ["Australia invented the rotary clothesline.", 0, "Rotary hoists were made in Geelong from 1911, and the Hills Hoist in Adelaide from 1945."], ["Australia invented spray-on skin for burns.", 0, "Fiona Wood and Marie Stoner developed it in Perth from 1993."], ["Australia invented atomic absorption spectroscopy.", 0, "A CSIRO team led by Alan Walsh developed it in Melbourne in the 1950s."], ["Australia invented grey-scale ultrasound imaging.", 0, "The Ultrasonics Institute in Sydney made it a world first from 1970."], ["Australia invented Wi-Fi.", 1, "A CSIRO team invented a key part of it, but Wi-Fi as a whole was an international effort."], ["Australia invented Google Maps.", 1, "It began in Sydney, but the idea came from two Danish brothers."], ["Australia invented the pacemaker.", 1, "Sydney doctors built an early external one in 1926. The implanted kind came from Sweden in 1958."], ["Australia invented ultrasound scanning.", 1, "Scanning began in Glasgow in 1958. Australia added grey-scale imaging."], ["Australia invented penicillin.", 1, "Adelaide-born Howard Florey turned it into a medicine, but the work was done in Oxford."], ["Australia invented refrigeration.", 1, "James Harrison made ice by machine in Geelong in 1851, but an American patented a refrigerating machine in the 1830s."], ["Australia invented the cervical cancer vaccine.", 1, "Its key technology came from the University of Queensland, and drug companies turned it into the vaccine."], ["Australia invented the tank.", 1, "Lancelot de Mole's 1912 design was rejected, and Britain built its own tanks separately."], ["Australia invented MRI scanning.", 2, "It was developed in the United States and Britain."], ["Australia invented GPS.", 2, "The United States Department of Defense built it."]];
+var L=['True','Partly true','False'];
+var box=document.getElementById('iq'),qs,i,score,picked;
+function start(){qs=D.slice();for(var k=qs.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),t=qs[k];qs[k]=qs[j];qs[j]=t}qs=qs.slice(0,10);i=0;score=0;show()}
+function show(){picked=false;var q=qs[i];box.innerHTML='<p class="qn">Question '+(i+1)+' of 10 · Score '+score+'</p><p class="qc">'+q[0]+'</p><div class="qb">'+L.map(function(l,n){return '<button type="button" data-n="'+n+'">'+l+'</button>'}).join('')+'</div><p class="qf" id="qf"></p>'}
+function end(){var m=score>=9?'Expert level.':score>=6?'Well done.':score>=3?'Some of these are trickier than they look.':'These claims fool a lot of people.';box.innerHTML='<p class="qc">You scored '+score+' out of 10.</p><p>'+m+' The full answers are below.</p><button type="button" id="qagain" class="qgo">Play again</button>';document.getElementById('qagain').focus()}
+box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+if(b.id==='qnext'){i++;if(i<10)show();else end();return}
+if(b.id==='qagain'){start();return}
+if(picked)return;picked=true;var n=+b.dataset.n,q=qs[i],ok=n===q[1];if(ok)score++;
+box.querySelectorAll('.qb button').forEach(function(x){x.disabled=true;if(+x.dataset.n===q[1])x.classList.add('right');else if(x===b)x.classList.add('wrong')});
+document.getElementById('qf').innerHTML='<strong>'+(ok?'Correct.':'Not quite. The answer is '+L[q[1]].toLowerCase()+'.')+'</strong> '+q[2]+'<button type="button" id="qnext" class="qgo">'+(i<9?'Next question':'See your score')+'</button>';
+document.getElementById('qnext').focus()});
+start();
+})();
+</script>
 
 <h2>True: invented in Australia</h2>
 
