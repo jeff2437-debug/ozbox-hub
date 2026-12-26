@@ -123,6 +123,14 @@ ${body}
 </html>`;
 
 const CATS = ['Odds & Probability', 'Money', 'Cars & Energy', 'Food'];
+// Fuller list for the /articles/ page: a short intro per topic and each explainer's summary and date
+const CAT_INTRO = {
+  'Odds & Probability': 'How likely things really are, from lotto jackpots to everyday risks, and the puzzles where intuition gets it wrong.',
+  'Money': 'Loans, savings and interest, with the arithmetic that decides how much you pay or earn over time.',
+  'Cars & Energy': 'What cars and electricity actually cost to run in Australia, and the units that get mixed up along the way.',
+  'Food': 'The numbers behind cooking at home versus buying takeaway.',
+};
+const articlesIndex = () => CATS.filter(c => ARTICLES.some(a => a.cat === c)).map(c => `<section class="prose"><h2>${c}</h2><p>${CAT_INTRO[c] || ''}</p><ul>${ARTICLES.filter(a => a.cat === c).map(a => `<li><a href="/articles/${a.slug}/"><strong>${a.title}</strong></a><br>${a.desc} <small>(${fmtDate(a.date)})</small></li>`).join('')}</ul></section>`).join('\n');
 const catBlocks = () => CATS.filter(c => ARTICLES.some(a => a.cat === c)).map(c => `<section class="cat"><h3>${c}</h3><ul>${ARTICLES.filter(a => a.cat === c).map(a => `<li><a href="/articles/${a.slug}/">${a.title}</a></li>`).join('')}</ul></section>`).join('');
 const home = `<header class="hero"><img src="/logo.svg" alt="ozbox logo" width="96" height="96"><div><h1>ozbox</h1>
 <p class="lede"><strong>Free Australian calculators and clear answers, with the numbers shown.</strong> Lotto odds, electric car costs, mortgage payoff,
@@ -221,7 +229,14 @@ const fmtDate = d => new Date(d + 'T00:00:00+10:00').toLocaleDateString('en-AU',
 mkdirSync(`${OUT}/articles`, { recursive: true });
 writeFileSync(`${OUT}/articles/index.html`, page('/articles/', 'Explainers: the numbers behind everyday decisions | ozbox',
   'Plain-English explainers from ozbox on odds and probability, money, cars and energy, and food, with worked examples and free tools.',
-  `<p class="crumbs"><a href="/">ozbox</a> › Explainers</p><h1>Explainers</h1><div class="prose"><p class="lede">Plain-English guides to the numbers behind everyday Australian decisions, with worked examples, tables and links to free tools for working out your own figures.</p></div><div class="cats">${catBlocks()}</div>`));
+  `<p class="crumbs"><a href="/">ozbox</a> › Explainers</p><h1>Explainers</h1><div class="prose"><p class="lede">Plain-English guides to the numbers behind everyday Australian decisions, with worked examples, tables and links to free tools for working out your own figures.</p>
+<p>Each explainer takes one question that people usually answer with a guess, such as whether a lotto ticket of 1-2-3-4-5-6 is a waste or what a car really costs to run each week, and works it through with real Australian numbers. You'll find the sums laid out step by step, so you can check them or swap in your own figures.</p></div>
+${articlesIndex()}
+<div class="prose"><h2>How these explainers are written</h2>
+<p><strong>Worked out, not copied.</strong> Every figure is calculated for the article, from the rules of the game, the loan or the product, and the working is shown.</p>
+<p><strong>Australian numbers.</strong> Prices, rates and rules are Australian ones, in Australian dollars, checked against official sources before publishing.</p>
+<p><strong>Dated and kept current.</strong> Each explainer shows the date it was written. When rates, prices or rules change, the examples are updated.</p>
+<p><strong>Nobody pays to be mentioned.</strong> No product, lender or retailer pays to appear in an explainer. Spotted a mistake? Email <a href="mailto:contact@ozbox.org">contact@ozbox.org</a> and it will be fixed.</p></div>`));
 for (const a of ARTICLES) {
   mkdirSync(`${OUT}/articles/${a.slug}`, { recursive: true });
   const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.desc, datePublished: a.date, dateModified: a.modified || a.date,
