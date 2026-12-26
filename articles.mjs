@@ -14,15 +14,8 @@ export const ARTICLES = [
     ['https://paradox.ozbox.org/', 'Paradox Lab: puzzles where intuition gets it wrong'],
     ['https://ev.ozbox.org/ev-myths/', 'EV myths and concerns: what the evidence says'],
   ],
-  body: `<p class="lede">Lists of "great Australian inventions" get shared a lot, and some of the claims on them don't hold up. This FAQ checks the best-known ones against the record and sorts them into three groups: true, partly true and false.</p>
+  body: `<p class="lede">Do you know which inventions come from Australia? Lists of "great Australian inventions" get shared a lot, and some of the claims on them don't hold up. Try these 10 and see how you go. A claim is partly true when there's a real Australian link but the claim goes too far.</p>
 
-<h2>How we sorted them</h2>
-<p><strong>True</strong> means the key invention was first made in Australia by people living and working here. A few of them were born overseas and moved to Australia before doing the work.</p>
-<p><strong>Partly true</strong> means there is a real Australian link, but the popular claim goes too far. Usually an Australian improved something that already existed, or an Australian did the work overseas.</p>
-<p><strong>False</strong> means the invention was made elsewhere, by people with no real Australian connection.</p>
-
-<h2>Quiz: true, partly true or false?</h2>
-<p>Test yourself first. The quiz picks 10 claims at random from the 21 answered below.</p>
 <div id="iq" class="quiz" aria-live="polite"><p>The quiz needs JavaScript. All the answers are in the sections below.</p></div>
 <p id="qskip" hidden><button type="button" class="qlink">Skip the quiz and show the answers</button></p>
 <script>
