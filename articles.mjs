@@ -2,6 +2,142 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'australian-inventions-true-or-false',
+  title: 'Australian inventions FAQ: what is true, partly true and false',
+  short: 'Australian inventions FAQ',
+  desc: 'Did Australia invent Wi-Fi, the black box, MRI or GPS? Popular Australian invention claims checked one by one and sorted into true, partly true and false.',
+  cat: 'History & Science',
+  date: '2026-12-26',
+  toolsTitle: 'Related reading',
+  tools: [
+    ['/articles/how-to-spot-a-misleading-statistic/', 'How to spot a misleading statistic'],
+    ['https://paradox.ozbox.org/', 'Paradox Lab: puzzles where intuition gets it wrong'],
+    ['https://ev.ozbox.org/ev-myths/', 'EV myths and concerns: what the evidence says'],
+  ],
+  body: `<p class="lede">Lists of "great Australian inventions" get shared a lot, and some of the claims on them don't hold up. This FAQ checks the best-known ones against the record and sorts them into three groups: true, partly true and false.</p>
+
+<h2>How we sorted them</h2>
+<p><strong>True</strong> means the key invention was first made in Australia by people living and working here. A few of them were born overseas and moved to Australia before doing the work.</p>
+<p><strong>Partly true</strong> means there is a real Australian link, but the popular claim goes too far. Usually an Australian improved something that already existed, or an Australian did the work overseas.</p>
+<p><strong>False</strong> means the invention was made elsewhere, by people with no real Australian connection.</p>
+
+<h2>Quick answers</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Claim: Australia invented...</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>The black box flight recorder</td><td>True</td></tr>
+<tr><td>The multi-channel cochlear implant (bionic ear)</td><td>True</td></tr>
+<tr><td>The polymer banknote</td><td>True</td></tr>
+<tr><td>The flu drug Relenza</td><td>True</td></tr>
+<tr><td>The ute</td><td>True</td></tr>
+<tr><td>The wine cask</td><td>True</td></tr>
+<tr><td>The dual-flush toilet</td><td>True</td></tr>
+<tr><td>The rotary clothesline (Hills Hoist)</td><td>True</td></tr>
+<tr><td>Spray-on skin</td><td>True</td></tr>
+<tr><td>Atomic absorption spectroscopy</td><td>True</td></tr>
+<tr><td>Grey-scale ultrasound imaging</td><td>True</td></tr>
+<tr><td>Wi-Fi</td><td>Partly true</td></tr>
+<tr><td>Google Maps</td><td>Partly true</td></tr>
+<tr><td>The pacemaker</td><td>Partly true</td></tr>
+<tr><td>Ultrasound</td><td>Partly true</td></tr>
+<tr><td>Penicillin</td><td>Partly true</td></tr>
+<tr><td>Refrigeration</td><td>Partly true</td></tr>
+<tr><td>The cervical cancer vaccine (Gardasil)</td><td>Partly true</td></tr>
+<tr><td>The tank</td><td>Partly true</td></tr>
+<tr><td>MRI scanning</td><td>False</td></tr>
+<tr><td>GPS</td><td>False</td></tr>
+</tbody>
+</table></div>
+
+<h2>True: invented in Australia</h2>
+
+<h3>Did an Australian invent the black box flight recorder?</h3>
+<p><strong>True.</strong> David Warren, born on Groote Eylandt in the Northern Territory, came up with the idea in Melbourne while working at the Aeronautical Research Laboratories on the 1953 Comet airliner crashes. His recorder captured both cockpit voices and instrument readings, and could be reused. Some earlier devices logged a few flight readings, but they were single-use, recorded no voices and weren't practical for everyday airline flights.</p>
+
+<h3>Did Australia invent the bionic ear?</h3>
+<p><strong>True, for the multi-channel cochlear implant used today.</strong> Graeme Clark, born in Camden, New South Wales, led the University of Melbourne team behind the first multi-channel implant, fitted at the Royal Victorian Eye and Ear Hospital in 1978. An American, William House, had earlier made a simpler single-channel implant, so "Australia invented the cochlear implant" goes slightly too far.</p>
+
+<h3>Were plastic banknotes invented in Australia?</h3>
+<p><strong>True.</strong> The Reserve Bank of Australia, CSIRO and the University of Melbourne developed the polymer banknote, first issued in 1988 for the bicentenary. A few countries had tried notes printed on a paper-like plastic fabric in the early 1980s, but the Australian note is widely described as the first true polymer banknote.</p>
+
+<h3>Was the flu drug Relenza invented in Australia?</h3>
+<p><strong>True.</strong> Zanamivir, sold as Relenza, was first made in 1989 by scientists at CSIRO working with the Victorian College of Pharmacy (now part of Monash University), led by Peter Colman and Joseph Varghese, with funding from the Australian company Biota.</p>
+
+<h3>Is the ute an Australian invention?</h3>
+<p><strong>True.</strong> Lew Bandt, a designer at Ford Australia in Geelong, designed the coupé utility after a farmer's wife reportedly asked for a car she could drive to church on Sunday and use to take pigs to market on Monday. Ford released it in 1934. Similar American models came later, from 1936.</p>
+
+<h3>Did an Australian invent the wine cask?</h3>
+<p><strong>True.</strong> Tom Angove of Angove's winery in Renmark, South Australia, came up with the bag-in-a-box wine cask in 1964 and patented it. Others later improved the design, but the idea started with him.</p>
+
+<h3>Is the dual-flush toilet Australian?</h3>
+<p><strong>True.</strong> The Australian company Caroma released the first practical dual-flush toilet in 1980. A Japanese two-lever design from 1960 didn't catch on, so Caroma's is the one that spread around the world.</p>
+
+<h3>Was the rotary clothesline invented in Australia?</h3>
+<p><strong>True.</strong> The rotary clothesline grew up in South Australia and Victoria. An Adelaide foundry applied for a patent on a rotary drying rack in 1895, Gilbert Toyne of Geelong sold rotary hoists from 1911, and Lance Hill began making the Hills Hoist in his Adelaide backyard in 1945.</p>
+
+<h3>Did an Australian invent spray-on skin?</h3>
+<p><strong>True.</strong> Fiona Wood and Marie Stoner developed spray-on skin cells for burns patients in Perth from 1993. Wood was born in England and moved to Perth in 1987, so the invention was made here by an Australian surgeon.</p>
+
+<h3>What is atomic absorption spectroscopy, and is it Australian?</h3>
+<p><strong>True.</strong> It is a way of measuring tiny amounts of metals in a sample, used in labs around the world for testing water, soil, food and blood. A CSIRO team in Melbourne led by Alan Walsh developed the modern method in the 1950s.</p>
+
+<h3>Did Australia invent grey-scale ultrasound?</h3>
+<p><strong>True.</strong> From 1970, the Ultrasonics Institute in Sydney, led by George Kossoff, added grey-scale imaging to its scanners. It was a world first, and it is why ultrasound can show soft tissue such as a baby in the womb in clear detail.</p>
+
+<h2>Partly true: a real link, but the claim goes too far</h2>
+
+<h3>Did Australia invent Wi-Fi?</h3>
+<p><strong>Partly true.</strong> A CSIRO team led by John O'Sullivan solved a key problem with fast indoor wireless networking: radio signals bounce off walls and arrive at slightly different times, scrambling the data. Their fix, patented in 1992, splits data across many frequencies at once, and it became part of the wireless standards that Wi-Fi uses. Wi-Fi as a whole, including the standards and the name, was put together internationally. So the fair claim is that a crucial part of Wi-Fi was invented in Australia.</p>
+
+<h3>Was Google Maps invented in Australia?</h3>
+<p><strong>Partly true.</strong> Google Maps began in 2003 in a spare bedroom in Sydney, at a start-up called Where 2 Technologies. The idea came from two Danish brothers, Lars and Jens Rasmussen, who built it with Noel Gordon, an Australian, and Stephen Ma. Google bought the company in 2004. It started in Australia, but it wasn't an all-Australian invention.</p>
+
+<h3>Did Australia invent the pacemaker?</h3>
+<p><strong>Partly true.</strong> In 1926, Mark Lidwill of Royal Prince Alfred Hospital and physicist Edgar Booth of the University of Sydney built a portable, mains-powered device to keep a failing heart beating. It was a genuine early pacemaker. The implanted pacemaker that people think of today was first fitted in Sweden in 1958.</p>
+
+<h3>Did Australia invent ultrasound?</h3>
+<p><strong>Partly true.</strong> Medical ultrasound scanning was first used in hospitals in Glasgow, Scotland, in 1958. The Australian contribution came soon after: a Sydney team built Australia's first practical scanner in 1961 and then made grey-scale imaging a world first (see above).</p>
+
+<h3>Did an Australian invent penicillin?</h3>
+<p><strong>Partly true.</strong> Alexander Fleming discovered penicillin in London. Howard Florey, born in Adelaide, led the Oxford team that turned it into a medicine in about 1939 to 1943, which saved millions of lives. So an Australian was central to it, but the work was done in England.</p>
+
+<h3>Was refrigeration invented in Australia?</h3>
+<p><strong>Partly true.</strong> James Harrison, a Scottish-born printer and engineer, had a mechanical ice-making machine running in Geelong in 1851, one of the earliest practical ones. But an American, Jacob Perkins, had patented a refrigerating machine in the 1830s.</p>
+
+<h3>Was the cervical cancer vaccine invented in Australia?</h3>
+<p><strong>Partly true.</strong> Ian Frazer and Jian Zhou developed the basic technology behind Gardasil at the University of Queensland. Frazer was born in Scotland and Zhou in China. The vaccine was then made into a product and sold by the drug companies Merck and CSL under licence.</p>
+
+<h3>Did an Australian invent the tank?</h3>
+<p><strong>Partly true at best.</strong> Lancelot de Mole of South Australia sent a design for a tracked armoured vehicle to the British War Office in 1912, and it was rejected. Britain developed its own tanks separately during World War I. A 1919 inquiry praised his design and repaid his costs, but it made no award for the invention itself.</p>
+
+<h2>False: not Australian</h2>
+
+<h3>Did Australia invent MRI?</h3>
+<p><strong>False.</strong> Magnetic resonance imaging was developed in the United States and Britain in the 1970s. Paul Lauterbur in New York and Peter Mansfield in Nottingham shared the 2003 Nobel Prize for it, and the American doctor Raymond Damadian patented an early use of the idea for detecting cancer.</p>
+
+<h3>Did Australia invent GPS?</h3>
+<p><strong>False.</strong> GPS was built by the United States Department of Defense from the 1970s. The nearest Australian link is Google Maps, which started in Sydney (see above), but that is a mapping app that uses GPS, not GPS itself.</p>
+
+<h2>The short version</h2>
+<ol>
+<li>Australia has a strong record in medical devices and science: the bionic ear, spray-on skin, grey-scale ultrasound and Relenza all started here.</li>
+<li>Everyday inventions like the ute, the wine cask, the Hills Hoist and the dual-flush toilet are Australian too.</li>
+<li>Wi-Fi and Google Maps have real Australian roots, but each was a wider effort.</li>
+<li>MRI and GPS are not Australian inventions.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="sources">
+<li>National Museum of Australia, <a href="https://www.nma.gov.au/defining-moments/resources/wi-fi">Wi-Fi</a></li>
+<li>National Health and Medical Research Council, <a href="https://www.nhmrc.gov.au/sites/default/files/documents/attachments/resources/Medical-ultrasound-Impact-case-Study.pdf">Medical ultrasound impact case study</a></li>
+<li>Atlassian, <a href="https://www.atlassian.com/blog/teamwork/why-google-maps-almost-didnt-reach-its-destination">Why Google Maps almost didn't reach its destination</a></li>
+<li>BBC Science Focus, <a href="https://www.sciencefocus.com/science/who-really-invented-the-mri-machine/">Who really invented the MRI machine?</a></li>
+<li>Wikipedia, <a href="https://en.wikipedia.org/wiki/List_of_Australian_inventions">List of Australian inventions</a>, with the individual articles on each invention and inventor</li>
+</ul>
+
+<p class="note">Spotted a claim we've got wrong, or one we've missed? Email <a href="mailto:contact@ozbox.org">contact@ozbox.org</a> and we'll check it.</p>`,
+},
+{
   slug: 'compound-interest-explained',
   title: 'Compound interest: the number that runs your finances',
   short: 'Compound interest explained',

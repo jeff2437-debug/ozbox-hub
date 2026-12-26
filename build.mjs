@@ -45,6 +45,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['26 Dec 2026', 'https://ozbox.org/articles/australian-inventions-true-or-false/', 'Australian inventions FAQ: what is true, partly true and false'],
   ['26 Dec 2026', 'https://paradox.ozbox.org/faster-is-slower/', 'Faster is slower: why a rushing crowd takes longer to leave'],
   ['22 Dec 2026', 'https://ozbox.org/articles/compound-interest-explained/', 'Compound interest: the number that runs your finances'],
   ['21 Dec 2026', 'https://ozbox.org/articles/how-to-spot-a-misleading-statistic/', 'How to spot a misleading statistic'],
@@ -122,13 +123,14 @@ ${body}
 </body>
 </html>`;
 
-const CATS = ['Odds & Probability', 'Money', 'Cars & Energy', 'Food'];
+const CATS = ['Odds & Probability', 'Money', 'Cars & Energy', 'Food', 'History & Science'];
 // Fuller list for the /articles/ page: a short intro per topic and each explainer's summary and date
 const CAT_INTRO = {
   'Odds & Probability': 'How likely things really are, from lotto jackpots to everyday risks, and the puzzles where intuition gets it wrong.',
   'Money': 'Loans, savings and interest, with the arithmetic that decides how much you pay or earn over time.',
   'Cars & Energy': 'What cars and electricity actually cost to run in Australia, and the units that get mixed up along the way.',
   'Food': 'The numbers behind cooking at home versus buying takeaway.',
+  'History & Science': 'Popular claims about science and history, checked against the record.',
 };
 const articlesIndex = () => CATS.filter(c => ARTICLES.some(a => a.cat === c)).map(c => `<section class="prose"><h2>${c}</h2><p>${CAT_INTRO[c] || ''}</p><ul>${ARTICLES.filter(a => a.cat === c).map(a => `<li><a href="/articles/${a.slug}/"><strong>${a.title}</strong></a><br>${a.desc} <small>(${fmtDate(a.date)})</small></li>`).join('')}</ul></section>`).join('\n');
 const catBlocks = () => CATS.filter(c => ARTICLES.some(a => a.cat === c)).map(c => `<section class="cat"><h3>${c}</h3><ul>${ARTICLES.filter(a => a.cat === c).map(a => `<li><a href="/articles/${a.slug}/">${a.title}</a></li>`).join('')}</ul></section>`).join('');
@@ -228,7 +230,7 @@ writeFileSync(`${OUT}/404.html`, page('/404', "Page not found | ozbox", 'That pa
 const fmtDate = d => new Date(d + 'T00:00:00+10:00').toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
 mkdirSync(`${OUT}/articles`, { recursive: true });
 writeFileSync(`${OUT}/articles/index.html`, page('/articles/', 'Explainers: the numbers behind everyday decisions | ozbox',
-  'Plain-English explainers from ozbox on odds and probability, money, cars and energy, and food, with worked examples and free tools.',
+  'Plain-English explainers from ozbox on odds and probability, money, cars and energy, food, and history and science, with worked examples and free tools.',
   `<p class="crumbs"><a href="/">ozbox</a> › Explainers</p><h1>Explainers</h1><div class="prose"><p class="lede">Plain-English guides to the numbers behind everyday Australian decisions, with worked examples, tables and links to free tools for working out your own figures.</p>
 <p>Each explainer takes one question that people usually answer with a guess, such as whether a lotto ticket of 1-2-3-4-5-6 is a waste or what a car really costs to run each week, and works it through with real Australian numbers. You'll find the sums laid out step by step, so you can check them or swap in your own figures.</p></div>
 ${articlesIndex()}
@@ -247,7 +249,7 @@ for (const a of ARTICLES) {
   writeFileSync(`${OUT}/articles/${a.slug}/index.html`, page(`/articles/${a.slug}/`, `${a.title} | ozbox`, a.desc,
     `<p class="crumbs"><a href="/">ozbox</a> › <a href="/articles/">Explainers</a> › ${a.cat}</p><article class="prose"><h1>${a.title}</h1><p class="meta">${a.cat} · ${fmtDate(a.date)}</p>
 ${a.body}
-<aside class="tools"><h2>Work out your own numbers</h2><ul>${a.tools.map(([u, t]) => `<li><a href="${u}">${t}</a></li>`).join('')}</ul></aside>
+<aside class="tools"><h2>${a.toolsTitle || 'Work out your own numbers'}</h2><ul>${a.tools.map(([u, t]) => `<li><a href="${u}">${t}</a></li>`).join('')}</ul></aside>
 ${more.length ? `<h2>More explainers</h2><ul>${more.map(b => `<li><a href="/articles/${b.slug}/">${b.title}</a></li>`).join('')}</ul>` : ''}
 <p class="small">General information only, not financial advice. Spotted an error? <a href="/contact/">Let us know</a>.</p></article>`, [ld, crumbs]));
 }
