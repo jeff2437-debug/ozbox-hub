@@ -2,6 +2,101 @@
 // cat: one of 'Money', 'Odds & Probability', 'Cars & Energy', 'Food'
 export const ARTICLES = [
 {
+  slug: 'is-cooking-takeaway-at-home-cheaper',
+  title: 'Is cooking takeaway at home really cheaper?',
+  short: 'Takeaway vs home cooking',
+  desc: 'Eight popular Australian takeaway dishes costed against home versions: price per serve, time in the kitchen, what you save per hour, and when buying it wins.',
+  cat: 'Food',
+  date: '2026-12-28',
+  toolsTitle: 'The recipes',
+  tools: [
+    ['https://fakeaway.ozbox.org/', 'All the Fakeaway Oz recipes, with costs per serve'],
+    ['https://fakeaway.ozbox.org/recipes/roast-pork-banh-mi-rolls/', 'Roast pork banh mi rolls'],
+    ['https://fakeaway.ozbox.org/recipes/air-fryer-chicken-schnitzel/', 'Air fryer chicken schnitzel'],
+    ['https://fakeaway.ozbox.org/healthier-swaps/', 'Healthier swaps'],
+  ],
+  body: `<p class="lede">Yes, for every dish we've costed. Across eight takeaway favourites, the ingredients for a home version came to a little over a third of the shop price. But the saving runs from about $3 a serve to nearly $14, and once you count your time, some dishes are far better value to make than others.</p>
+
+<h2>Eight dishes, side by side</h2>
+<p>These figures come from our own recipe site, <a href="https://fakeaway.ozbox.org/">Fakeaway Oz</a>. The home cost uses typical Coles and Woolworths prices in late 2026 for the version closest to the original.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Dish (one serve)</th><th>Takeaway</th><th>At home</th><th>You save</th></tr></thead>
+<tbody>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/air-fryer-chicken-schnitzel/">Chicken schnitzel</a></td><td>$17.00</td><td>$3.28</td><td>$13.72</td></tr>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/roast-pork-banh-mi-rolls/">Roast pork banh mi</a></td><td>$16.90</td><td>$4.63</td><td>$12.27</td></tr>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/char-siu-pork-with-rice/">Char siu pork with rice</a></td><td>$17.00</td><td>$4.82</td><td>$12.18</td></tr>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/bondi-burger/">Bondi-style chicken burger</a></td><td>$14.95</td><td>$5.82</td><td>$9.13</td></tr>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/lemon-chicken/">Lemon chicken</a></td><td>$11.00</td><td>$4.48</td><td>$6.52</td></tr>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/sweet-and-sour-pork/">Sweet and sour pork</a></td><td>$11.00</td><td>$5.57</td><td>$5.43</td></tr>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/chicken-burritos/">Chicken burrito</a></td><td>$9.50</td><td>$6.25</td><td>$3.25</td></tr>
+<tr><td><a href="https://fakeaway.ozbox.org/recipes/char-siu-pork-rice-paper-rolls/">Rice paper roll (each)</a></td><td>$4.70</td><td>$1.77</td><td>$2.93</td></tr>
+</tbody></table></div>
+<p>One of each would cost $102.05 to buy and $36.62 in ingredients to make.</p>
+
+<h2>How fair is the comparison?</h2>
+<p>Takeaway prices vary a lot between suburbs, and between ordering at the counter and through an app. Some of ours need explaining:</p>
+<ul>
+<li><strong>Schnitzel and char siu pork</strong> use our own estimates of a typical shop price. The schnitzel price is for a shop meal, while the home cost is for the schnitzel alone, so sides would shrink that gap.</li>
+<li><strong>The banh mi and burger</strong> are delivery-app prices. A suburban bakery usually charges less for a banh mi.</li>
+<li><strong>Lemon chicken and sweet and sour pork</strong> are half of a $22 dish that feeds two. Rice isn't included on the takeaway side.</li>
+<li><strong>The burrito</strong> is up against a mini burrito from a value menu. Ours is a much bigger serve, at about 590 g, so the $3.25 saving undersells it.</li>
+</ul>
+<p>Delivery and service fees aren't included. If you order through an app, add those to the takeaway side.</p>
+
+<h2>What your time is worth</h2>
+<p>Ingredients are only half the story. This table takes the saving on a whole batch and divides it by the time spent preparing and cooking. Marinating and resting are left out, because you can do something else.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Batch</th><th>Prep and cooking</th><th>Saved per batch</th><th>Saved per hour (about)</th></tr></thead>
+<tbody>
+<tr><td>Roast pork banh mi (8 rolls)</td><td>30 min</td><td>$98</td><td>$196</td></tr>
+<tr><td>Chicken schnitzel (makes 4)</td><td>30 min</td><td>$55</td><td>$110</td></tr>
+<tr><td>Char siu pork with rice (3 serves)</td><td>40 min</td><td>$37</td><td>$55</td></tr>
+<tr><td>Rice paper rolls (10 rolls)</td><td>45 min</td><td>$29</td><td>$39</td></tr>
+<tr><td>Bondi-style burger (makes 2)</td><td>30 min</td><td>$18</td><td>$37</td></tr>
+<tr><td>Lemon chicken (3 serves)</td><td>40 min</td><td>$20</td><td>$29</td></tr>
+<tr><td>Sweet and sour pork (3 serves)</td><td>45 min</td><td>$16</td><td>$22</td></tr>
+<tr><td>Chicken burritos (makes 4)</td><td>50 min</td><td>$13</td><td>$16</td></tr>
+</tbody></table></div>
+<p>The order changes. What matters most is <strong>batch size</strong>. The banh mi uses ready-roasted pork, so half an hour gives you eight rolls. The burger saves more per serve than a rice paper roll, but one batch only makes two.</p>
+<p>These numbers assume you would have bought every serve. Eight banh mi for one person isn't a $98 saving if you'd only have bought one. And takeaway takes time as well: ordering, driving, parking and waiting can easily use up 20 minutes.</p>
+
+<h2>The costs people forget</h2>
+<h3>Whole packets</h3>
+<p>Our home costs count only what a recipe uses: two tablespoons of a sauce, not the bottle. That's fair if you'll use the rest. It isn't if the bottle sits in the fridge door until you throw it out.</p>
+<p>Say you make the burritos for the first time and spend $15 on spices and sauces you didn't have. The batch saves $13, so you're $2 behind. Make them again from the same jars and you're ahead. The first go is the dear one.</p>
+<h3>Food you don't finish</h3>
+<p>Half a lettuce and most of a bunch of coriander can cancel out a small saving. Choosing two dishes in the same week that share ingredients helps. Our rice paper rolls and char siu pork with rice both start with the same marinated pork.</p>
+<h3>Power</h3>
+<p>This one is smaller than most people expect. A 1,500-watt air fryer running flat out for 15 minutes uses 0.375 kWh. At 35 cents a kWh, that's about 13 cents for the whole batch. If those units are a mystery, see <a href="/articles/kw-vs-kwh-explained/">kW vs kWh explained</a>.</p>
+
+<h2>Is it healthier?</h2>
+<p>Not automatically. A home burger with the same mayo, cheese and salt is still that burger. The difference is that you decide what goes in. Each Fakeaway Oz recipe has a second, healthier version, and for most dishes the sodium drops sharply:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Dish (one serve)</th><th>Closest to the original</th><th>Healthier version</th><th>Change in sodium</th></tr></thead>
+<tbody>
+<tr><td>Sweet and sour pork</td><td>1,257 mg</td><td>138 mg</td><td>89% less</td></tr>
+<tr><td>Bondi-style burger</td><td>1,581 mg</td><td>416 mg</td><td>74% less</td></tr>
+<tr><td>Chicken schnitzel</td><td>564 mg</td><td>216 mg</td><td>62% less</td></tr>
+<tr><td>Char siu pork with rice</td><td>1,077 mg</td><td>475 mg</td><td>56% less</td></tr>
+<tr><td>Chicken burrito</td><td>1,610 mg</td><td>1,249 mg</td><td>22% less</td></tr>
+</tbody></table></div>
+<p>Both columns are our own home recipes, estimated from typical product labels. They don't show what's in any shop's version. Serving sizes differ a little too: the healthier burrito is smaller, for example. The suggested upper limit for Australian adults is 2,000 mg of sodium a day, so the saltier burger alone would use up more than three-quarters of it.</p>
+<p>The healthier versions aren't dearer, either. Seven of the eight cost less than the original style, and the burger costs 6 cents more.</p>
+
+<h2>When buying it wins</h2>
+<ul>
+<li><strong>You're cooking for one</strong> and won't eat or freeze the leftovers.</li>
+<li><strong>The recipe needs several things you'll never use again.</strong></li>
+<li><strong>The shop has a good value menu.</strong> The burrito was one of our smallest savings because we compared it with a cheap one.</li>
+<li><strong>You're worn out.</strong> A night off has a value that doesn't fit in a table.</li>
+</ul>
+
+<h2>What it adds up to</h2>
+<p>Swap one takeaway night a week for home-made Bondi-style burgers for two and you'd save about $18 each time, or roughly $950 over a year. Swap one lemon chicken for two a fortnight and it's about $340.</p>
+<p>If you want the most back for the least effort, start with something that makes a big batch, uses a shortcut like ready-roasted pork or pre-sliced chicken, and shares its ingredients with another meal. Then check your own numbers. What you normally pay and what's already in your pantry matter more than our averages.</p>
+<p class="small">Prices are estimates from late 2026 and will vary by shop and suburb. We're not affiliated with any of the restaurants or brands behind the originals.</p>`,
+},
+{
   slug: 'australian-inventions-quiz',
   title: 'Australian inventions quiz: true, partly true or false?',
   short: 'Australian inventions quiz',
