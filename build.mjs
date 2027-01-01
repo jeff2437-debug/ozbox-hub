@@ -45,6 +45,7 @@ const SITES = [
   ]],
 ];
 const NEW = [
+  ['2 Jan 2027', 'https://paradox.ozbox.org/survivorship-bias/', 'Survivorship bias: why you armour the places with no bullet holes'],
   ['28 Dec 2026', 'https://ozbox.org/articles/is-cooking-takeaway-at-home-cheaper/', 'Is cooking takeaway at home really cheaper?'],
   ['28 Dec 2026', 'https://paradox.ozbox.org/prisoners-dilemma/', "The prisoner's dilemma: play it and run a tournament"],
   ['26 Dec 2026', 'https://ozbox.org/articles/australian-inventions-quiz/', 'Australian inventions quiz: true, partly true or false?'],
