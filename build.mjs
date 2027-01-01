@@ -51,7 +51,7 @@ const NEW = [
   ['26 Dec 2026', 'https://ozbox.org/articles/australian-inventions-quiz/', 'Australian inventions quiz: true, partly true or false?'],
   ['26 Dec 2026', 'https://ozbox.org/articles/australian-inventions-true-or-false/', 'Australian inventions FAQ: what is true, partly true and false'],
   ['26 Dec 2026', 'https://paradox.ozbox.org/faster-is-slower/', 'Faster is slower: why a rushing crowd takes longer to leave'],
-  ['22 Dec 2026', 'https://ozbox.org/articles/compound-interest-explained/', 'Compound interest: the number that runs your finances'],
+  ['22 Dec 2026', 'https://ozbox.org/articles/compound-interest-explained/', 'Compound interest explained, with Australian examples'],
   ['21 Dec 2026', 'https://ozbox.org/articles/how-to-spot-a-misleading-statistic/', 'How to spot a misleading statistic'],
   ['19 Dec 2026', 'https://paradox.ozbox.org/ramp-metering/', 'Ramp metering: why signals make motorways faster'],
   ['19 Dec 2026', 'https://paradox.ozbox.org/secretary-problem/', 'The secretary problem: the 37% rule'],

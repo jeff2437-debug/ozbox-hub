@@ -259,7 +259,7 @@ start();
 },
 {
   slug: 'compound-interest-explained',
-  title: 'Compound interest: the number that runs your finances',
+  title: 'Compound interest explained, with Australian examples',
   short: 'Compound interest explained',
   desc: 'How compounding works, the rule of 72, and why it builds savings and super but makes credit card debt snowball. Worked Australian examples and a calculator.',
   cat: 'Money',
@@ -270,7 +270,7 @@ start();
     ['https://mortgage.ozbox.org/pay-off-mortgage-in-10-15-or-20-years/', 'Pay off a mortgage in 10, 15 or 20 years'],
     ['/articles/paying-off-a-loan-faster/', 'The maths of paying off a loan faster'],
   ],
-  body: `<p class="lede">Compound interest is interest on interest. On its own that sounds minor, but over decades it decides how big your super gets, how long your home loan takes and how fast a credit card balance grows. It works the same way in both directions. Here's how it works, with worked Australian examples and a calculator to try your own numbers.</p>
+  body: `<p class="lede">Compound interest is interest on interest. Over decades it has a big effect on how large your super gets, how long your home loan takes and how fast a credit card balance grows. There are worked Australian examples below, and a calculator for your own numbers.</p>
 
 <h2>Simple interest vs compound interest</h2>
 <p>Put $10,000 somewhere that pays 5% a year.</p>
@@ -300,7 +300,7 @@ start();
 <tr><td>Daily</td><td>$16,487</td><td>5.13%</td></tr>
 </tbody>
 </table></div>
-<p>The difference is real but small. The rate and the number of years matter far more than how often interest is added. When comparing savings accounts, look at the rate first, and remember that a high "bonus" rate often depends on conditions such as depositing a set amount each month.</p>
+<p>Over 10 years, daily compounding earns only $198 more than yearly. The rate and the number of years matter far more than how often interest is added. When comparing savings accounts, look at the rate first, and remember that a high "bonus" rate often depends on conditions such as depositing a set amount each month.</p>
 
 <h2>The rule of 72</h2>
 <p>A handy shortcut: divide 72 by the yearly interest rate to get roughly how many years it takes for money to double.</p>
@@ -319,7 +319,7 @@ start();
 <p>It's accurate to within a few months for everyday rates. (The exact figure comes from logarithms; 72 is used because it's close to the right answer and divides neatly by 2, 3, 4, 6, 8, 9 and 12.)</p>
 <p>The rule works for anything that grows by a steady percentage. At 3% inflation, prices double in about 24 years. A credit card balance at 20% doubles in under four years if nothing is paid off. And at 6% a year, money doubles roughly every 12 years, so over 36 years it doubles three times: $10,000 becomes about $80,000.</p>
 
-<h2>Time is the biggest ingredient</h2>
+<h2>Why starting early matters</h2>
 <p>Because compounding speeds up as the years go on, <em>when</em> money goes in matters more than almost anything else. Compare two savers who each put $200 a month into an investment earning 7% a year:</p>
 <ul>
 <li><strong>Saver A</strong> starts at 25, stops at 35 and never adds another cent. Total paid in: $24,000.</li>
@@ -333,7 +333,7 @@ start();
 <tr><td>Both (age 25 to 67)</td><td>$100,800</td><td>$609,000</td></tr>
 </tbody>
 </table></div>
-<p>Saver A paid in less than a third as much and still ends up ahead, because A's money had an extra ten years to compound. Real investments don't earn a smooth 7% every year, but the pattern holds: early dollars do the heavy lifting.</p>
+<p>Saver A paid in less than a third as much and still ends up ahead, because A's money had an extra ten years to compound. Real investments don't earn a smooth 7% every year, but the pattern holds: money invested early still has the longest to grow.</p>
 
 <h2>Super: compounding over a whole career</h2>
 <p>Superannuation is where most Australians feel compounding most. Since 1 July 2025 employers pay 12% of ordinary earnings into super. On an $80,000 salary that's $9,600 a year, or about $8,160 after the 15% contributions tax.</p>
@@ -345,10 +345,10 @@ start();
 <tr><td>5%</td><td>$326,400</td><td>$985,700</td><td>$659,300</td></tr>
 </tbody>
 </table></div>
-<p>Two things stand out. Most of the final balance is growth, not contributions. And a single percentage point, which is roughly the gap between a low-fee fund and a high-fee one, is worth about $277,000 by the end. Fees compound too, against you, which is why a small-looking yearly fee can matter so much over a career.</p>
+<p>Most of the final balance is growth: $936,500 of the $1,262,900 at 6%. A single percentage point, which is roughly the gap between a low-fee fund and a high-fee one, is worth about $277,000 by the end. Fees compound too, against you, which is why a small-looking yearly fee can matter so much over a career.</p>
 
 <h2>When compounding works against you</h2>
-<p>Everything above applies in reverse when you owe money. Interest that isn't paid off gets added to the balance, and then it attracts interest of its own.</p>
+<p>When you owe money, any interest you don't pay off is added to the balance and then charged interest itself.</p>
 <h3>Credit cards</h3>
 <p>Australian credit cards commonly charge around 20% a year on purchases, worked out daily and charged monthly. Once you carry a balance, the interest-free days usually stop as well. Here's a $5,000 balance at 20%, with no new spending, paid off in different ways:</p>
 <div class="tablewrap"><table>
@@ -364,8 +364,8 @@ start();
 <h3>Home loans</h3>
 <p>A home loan charges interest on the balance each month too, but your regular repayment covers that interest plus a bit of principal, so the interest never piles up on itself. That's the point of a principal and interest loan. Even so, at 6% over 30 years, total interest can be more than the amount borrowed. Every extra dollar you pay stops that dollar being charged interest for the rest of the loan, which is compounding working for you. <a href="/articles/paying-off-a-loan-faster/">The maths of paying off a loan faster</a> walks through this, and the <a href="https://mortgage.ozbox.org/">ozbox mortgage calculator</a> shows it for your own loan.</p>
 
-<h2>Inflation: the quiet compounding</h2>
-<p>Prices compound as well. At 3% inflation, in 10 years $100 will buy only what about $74 buys today, and in 20 years only what about $55 buys today. Cash that earns less than inflation is shrinking in real terms, even while the balance goes up.</p>
+<h2>Inflation compounds too</h2>
+<p>At 3% inflation, in 10 years $100 will buy only what about $74 buys today, and in 20 years only what about $55 buys today. Cash that earns less than inflation is shrinking in real terms, even while the balance goes up.</p>
 <p>A useful rough guide is the <strong>real return</strong>: your interest rate minus inflation. A savings account at 5% with 3% inflation grows your buying power by about 2% a year, and a little less once tax on the interest is taken out. In Australia, interest on savings is taxed at your marginal rate, which slows compounding. Super's lower tax rate is a big part of why it grows faster.</p>
 
 <h2>Try your own numbers</h2>
@@ -404,7 +404,7 @@ start();
 
 <h2>The short version</h2>
 <ol>
-<li>Compounding grows by a percentage, so it starts slowly and speeds up. Time matters more than anything.</li>
+<li>Compounding grows by a percentage, so it starts slowly and speeds up. Time matters more than almost anything else.</li>
 <li>Divide 72 by the rate to estimate how many years it takes to double.</li>
 <li>Small rate differences, including fees, become large dollar differences over decades.</li>
 <li>Debt compounds too. Pay more than the minimum on credit cards, and clear high-rate debts first.</li>
